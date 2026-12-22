@@ -9,7 +9,7 @@ public class TestConexion {
 		if (Conexion.probar()) {
 			System.out.println("OK: conexion exitosa con MySQL.");
 		} else {
-			System.out.println("ERROR: no se pudo conectar. Revisa util/Conexion.java (usuario, clave y base de datos).");
+			System.out.println("ERROR: no se pudo conectar. Revisa database.properties (usuario, clave, servidor, puerto y base de datos) o las propiedades -Dsf.db.*.");
 		}
 	}
 }

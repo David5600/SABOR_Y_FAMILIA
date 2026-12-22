@@ -1,0 +1,32 @@
+# =====================================================================
+#  SABOR & FAMILIA - Plantilla de configuracion de la base de datos
+# =====================================================================
+#  Copia este archivo como "database.properties" en esta misma carpeta
+#  (src/main/resources/database.properties) y completa tus datos locales.
+#
+#  - database.properties esta excluido en .gitignore: NUNCA lo subas a Git.
+#  - En Eclipse, src/main/resources se copia a build/classes y, al ejecutar
+#    en Tomcat 9, a WEB-INF/classes. Por eso el archivo funciona tanto en
+#    pruebas (Run As > Java Application) como en la web (Run on Server / WAR).
+#  - Para usar un archivo fuera del proyecto (por ejemplo, en produccion),
+#    indica su ruta con la propiedad de sistema: -Dsf.db.archivo=RUTA
+#
+#  Las propiedades de sistema -Dsf.db.usuario, -Dsf.db.clave,
+#  -Dsf.db.nombre, -Dsf.db.servidor y -Dsf.db.puerto tienen prioridad sobre
+#  estos valores (se usan en las pruebas automatizadas).
+# =====================================================================
+
+# Usuario de MySQL con permisos sobre la base (crea un usuario propio para produccion)
+usuario=TU_USUARIO_MYSQL
+
+# Contrasena de ese usuario
+clave=TU_CLAVE_MYSQL
+
+# Nombre de la base de datos (por defecto: BD_SABOR_FAMILIA)
+nombre=BD_SABOR_FAMILIA
+
+# Servidor MySQL (por defecto: localhost)
+servidor=localhost
+
+# Puerto MySQL (por defecto: 3306)
+puerto=3306

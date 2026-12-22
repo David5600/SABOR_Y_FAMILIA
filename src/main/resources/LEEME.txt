@@ -1,1 +1,4 @@
-Carpeta de recursos de Java (Eclipse la compila junto a src/main/java). Por ahora no se usa.
+Recursos de Java: Eclipse copia esta carpeta a build/classes y, al ejecutar en Tomcat, a WEB-INF/classes.
+
+- database.properties.example: plantilla versionada (sin credenciales reales). Cópiala como database.properties y completa tus datos locales.
+- database.properties: configuración local con tus credenciales de MySQL. Está excluida en .gitignore y no se versiona.

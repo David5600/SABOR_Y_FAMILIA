@@ -41,19 +41,45 @@ Sin Maven, sin Gradle, sin frameworks. Todo lo que necesita la web (Bootstrap, i
 El JAR **ya está incluido** en `src\main\webapp\WEB-INF\lib\`, junto con `jstl-1.2.jar`. Eclipse lo reconoce solo (aparece en *Web App Libraries*) y Tomcat lo carga al ejecutar. **No tienes que hacer nada.**
 Si prefieres usar tu propia copia del JAR: reemplaza el archivo dentro de esa carpeta y pulsa `F5` sobre el proyecto.
 
-### Paso 5 — Tus credenciales de MySQL (el único archivo que editas)
-Abre `src/main/java/util/Conexion.java` y cambia **solo estas tres líneas**:
+### Paso 5 — Tus credenciales de MySQL (archivo local, fuera de Git)
+Las credenciales ya **no** están en el código. El proyecto trae la plantilla `src/main/resources/database.properties.example` (sin credenciales reales). Crea tu archivo local `src/main/resources/database.properties` a partir de ella:
 
-```java
-private static final String USUARIO = "root";
-private static final String CLAVE = "TU_CLAVE_DE_MYSQL";
-private static final String BASE_DE_DATOS = "BD_SABOR_FAMILIA";
+**Desde Eclipse (recomendado):**
+1. En Project Explorer, expande `src/main/resources`.
+2. Clic derecho en `database.properties.example` → `Copy` (`Ctrl+C`).
+3. Clic derecho en la carpeta `src/main/resources` → `Paste` (`Ctrl+V`).
+4. Renombra la copia como `database.properties` (`F2`).
+5. Ábrelo y escribe tus propios datos:
+
+```properties
+usuario=TU_USUARIO_MYSQL
+clave=TU_CLAVE_MYSQL
+nombre=BD_SABOR_FAMILIA
+servidor=localhost
+puerto=3306
 ```
+
+6. Guarda con `Ctrl+S`.
+
+**Si lo creas fuera de Eclipse** (Explorador de Windows o terminal): copia y renombra el archivo en `src/main/resources/`, edítalo con tu editor y, en Eclipse, selecciona el proyecto **`SABOR_Y_FAMILIA`** y pulsa **`F5`** (Refresh). Así Eclipse descubre el archivo y lo copia a `build/classes`.
+
+* `usuario` y `clave` son **tus** credenciales de MySQL (puedes usar `root` o crear un usuario propio para la aplicación; tienes un ejemplo de `CREATE USER` en el README, paso 5).
+* `nombre`, `servidor` y `puerto` son opcionales; por defecto `BD_SABOR_FAMILIA`, `localhost` y `3306`.
+* No escribas contraseñas reales en `database.properties.example`, en este archivo ni en el código.
+
+`database.properties` está excluido en `.gitignore`: **nunca se sube a Git**. La plantilla `.example` sí se versiona. En Eclipse, `src/main/resources` se copia a `build/classes` y, al ejecutar en Tomcat, a `WEB-INF/classes`, así que el mismo archivo sirve para las pruebas y para la web. Edita siempre el archivo de `src/main/resources` (no las copias de `build/` ni las del servidor) y vuelve a publicar. Si prefieres guardarlo fuera del proyecto, indica su ruta con `-Dsf.db.archivo=RUTA`.
+
 Para comprobar: clic derecho en `src/main/java/test/TestConexion.java` → `Run As > Java Application`. Debe decir **OK: conexión exitosa con MySQL.**
 
-### Paso 6 — Ejecutar
-Clic derecho en el proyecto → `Run As > Run on Server > Apache Tomcat v9.0 > Finish`.
-Abre: **http://localhost:8080/SABOR_Y_FAMILIA/**
+### Paso 6 — Ejecutar con Run on Server
+1. Asegúrate de que MySQL esté encendido y de que `TestConexion` haya funcionado.
+2. En Project Explorer, clic derecho sobre el **proyecto `SABOR_Y_FAMILIA`** (no sobre un archivo de `Servers`, `build` ni `WEB-INF/classes`) → `Run As > Run on Server`.
+3. Elige `Apache Tomcat v9.0` → `Finish`.
+4. Abre: **http://localhost:8080/SABOR_Y_FAMILIA/** (redirige a `/inicio`).
+
+> La aplicación vive en el contexto `/SABOR_Y_FAMILIA`. `http://localhost:8080/` da 404 (es la raíz de Tomcat) y `.../WEB-INF/classes/util/Conexion.java` también da 404 porque `WEB-INF` está protegido. No ejecutes archivos desplegados: usa siempre **Run on Server sobre el proyecto**.
+>
+> Guía completa (requisitos, usuario propio de MySQL, propiedades `-Dsf.db.*` y más): [`README.md`](README.md).
 
 ---
 
@@ -94,23 +120,30 @@ Detalle de carpetas y medidas sugeridas: `src/main/webapp/img/LEEME-IMAGENES.txt
 
 ```
 SABOR_Y_FAMILIA/
+├─ README.md                        guía completa de instalación y uso
+├─ LEEME.md                         esta guía rápida
 ├─ sql/BD_SABOR_FAMILIA.sql         script completo (tablas, procedimientos, datos)
 ├─ docs/ARQUITECTURA.md             decisiones de diseño y seguridad
-├─ src/main/java/
-│  ├─ dao/         DAOFactory, MysqlDAOFactory
-│  ├─ interfaces/  una interfaz por módulo (UsuarioInterface, PedidoInterface…)
-│  ├─ modelo/      implementaciones JDBC (llaman procedimientos almacenados)
-│  ├─ entidad/     clases de datos (Usuario, Producto, Pedido, Carrito…)
-│  ├─ servlet/     controladores (+ admin/, cliente/, trabajador/)
-│  ├─ filtro/      codificación y cabeceras, CSRF, control de acceso por rol
-│  ├─ listeners/   arranque (configuración) y contador de sesiones
-│  ├─ tags/        etiquetas y funciones EL (<sf:precio>, <sf:estado>, ${sf:fecha(x)})
-│  ├─ util/        Conexion, Seguridad, Validador, SesionProject, enums…
-│  └─ test/        TestConexion, TestModelos, GeneradorHash
-└─ src/main/webapp/
-   ├─ WEB-INF/ web.xml, sf.tld, lib/ (JDBC, JSTL), fragmentos/, vistas/ (todas las JSP)
-   ├─ css/ js/ fonts/ img/          recursos estáticos (todo incluido)
-   └─ index.jsp
+└─ src/main/
+   ├─ java/
+   │  ├─ dao/         DAOFactory, MysqlDAOFactory
+   │  ├─ interfaces/  una interfaz por módulo (UsuarioInterface, PedidoInterface…)
+   │  ├─ modelo/      implementaciones JDBC (llaman procedimientos almacenados)
+   │  ├─ entidad/     clases de datos (Usuario, Producto, Pedido, Carrito…)
+   │  ├─ servlet/     controladores (+ admin/, cliente/, trabajador/)
+   │  ├─ filtro/      codificación y cabeceras, CSRF, control de acceso por rol
+   │  ├─ listeners/   arranque (configuración) y contador de sesiones
+   │  ├─ tags/        etiquetas y funciones EL (<sf:precio>, <sf:estado>, ${sf:fecha(x)})
+   │  ├─ util/        Conexion, Seguridad, Validador, SesionProject, enums…
+   │  └─ test/        TestConexion, TestModelos, GeneradorHash
+   ├─ resources/
+   │  ├─ database.properties.example plantilla versionada (sin credenciales reales)
+   │  └─ database.properties         tu configuración local (ignorada por Git)
+   └─ webapp/
+      ├─ WEB-INF/ web.xml, sf.tld, lib/ (JDBC, JSTL), fragmentos/, vistas/ (todas las JSP)
+      ├─ css/ js/ fonts/ img/          recursos estáticos (todo incluido)
+      ├─ META-INF/MANIFEST.MF
+      └─ index.jsp
 ```
 Las JSP viven en `WEB-INF/vistas`: nadie puede abrirlas escribiendo su dirección; siempre pasan por un servlet.
 
@@ -120,14 +153,16 @@ Las JSP viven en `WEB-INF/vistas`: nadie puede abrirlas escribiendo su direcció
 
 | Síntoma | Causa / solución |
 |---|---|
-| Pantalla "Algo salió mal" y en consola `Access denied` | Usuario o clave incorrectos en `util/Conexion.java` |
-| `Unknown database 'bd_sabor_familia'` | Falta ejecutar el script SQL (Paso 1) |
-| `No se encontró el driver de MySQL` | El JAR debe estar en `WEB-INF/lib` (ya viene incluido) |
-| Errores rojos en `javax.servlet…` | Falta marcar Tomcat 9 en *Targeted Runtimes* (Paso 3) |
-| Error 404 al abrir la web | Usa la URL con el nombre del proyecto: `/SABOR_Y_FAMILIA/` |
-| Puerto 8080 ocupado | Cambia el puerto en la vista *Servers* de Eclipse (doble clic en el servidor) |
-| "Tu sesión expiró o el formulario no es válido" (403) | La página estuvo abierta mucho tiempo; recárgala y reintenta |
-| Tildes raras en MySQL Workbench | Es solo visualización; la base usa `utf8mb4` |
+| En consola: `No se encontro database.properties en el classpath.` o `Falta configurar el usuario y la clave de MySQL.` | El archivo no llegó al classpath. Comprueba que exista `src/main/resources/database.properties` con `usuario` y `clave`; selecciona el proyecto en Project Explorer y pulsa **`F5`**; luego ejecuta **Run on Server sobre el proyecto**. Si sigue igual, `Project > Clean…` sobre `SABOR_Y_FAMILIA` y vuelve a publicar. |
+| Pantalla "Algo salió mal" (500) | Mira la consola de Tomcat en Eclipse: normalmente es `database.properties` ausente (fila anterior), `Access denied` por usuario/clave incorrectos o `Unknown database` por no haber ejecutado el script SQL (Paso 1). |
+| `Unknown database 'bd_sabor_familia'` | Falta ejecutar el script SQL (Paso 1). |
+| `No se encontró el driver de MySQL` | El JAR debe estar en `src/main/webapp/WEB-INF/lib` (ya viene incluido); pulsa `F5` sobre el proyecto. |
+| Errores rojos en `javax.servlet…` | Falta marcar Tomcat 9 en *Targeted Runtimes* (Paso 3). |
+| Error 404 al abrir `http://localhost:8080/` | Es la raíz de Tomcat, sin contexto. Usa **http://localhost:8080/SABOR_Y_FAMILIA/**. |
+| Error 404 en `/SABOR_Y_FAMILIA/WEB-INF/classes/util/Conexion.java` | Es normal: `WEB-INF` está protegido por Tomcat. No ejecutes archivos desplegados; usa **Run on Server sobre el proyecto**. |
+| Puerto 8080 ocupado | Detén el proceso que lo usa o cambia el puerto en la vista *Servers* de Eclipse (doble clic en el servidor). |
+| "Tu sesión expiró o el formulario no es válido" (403) | La página estuvo abierta mucho tiempo; recárgala y reintenta. |
+| Tildes raras en MySQL Workbench | Es solo visualización; la base usa `utf8mb4`. |
 
 ---
 

@@ -47,6 +47,11 @@ node_modules/
 secrets/
 *.secret
 
+# --- Configuracion local de la base de datos (credenciales reales) ---
+database.properties
+database.properties.*
+!database.properties.example
+
 # --- Archivos subidos por usuarios / datos locales ---
 uploads/
 SABOR_FAMILIA_uploads/

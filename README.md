@@ -85,23 +85,31 @@ Ofrecer una solución académica y funcional que digitalice la operación de un 
 
 ## Requisitos previos
 
-| Programa | Versión | Nota |
+| Programa | Versión | Para qué se usa |
 |---|---|---|
-| JDK | **21** | Eclipse debe usar este JDK |
-| Eclipse | *IDE for Enterprise Java and Web Developers* | Incluye soporte *Dynamic Web Project* |
-| Apache Tomcat | **9.0.x** | Runtime configurado en Eclipse |
-| MySQL Server | 8.x | Se recomienda MySQL Workbench |
+| **JDK** | **21** (LTS) | Compilar y ejecutar el proyecto; Eclipse debe usar este JDK |
+| **Eclipse IDE** | *IDE for Enterprise Java and Web Developers* | Editar, compilar y publicar el *Dynamic Web Project* |
+| **Apache Tomcat** | **9.0.x** | Contenedor de servlets configurado como runtime en Eclipse |
+| **MySQL Server** | **8.x** | Base de datos `BD_SABOR_FAMILIA` (`utf8mb4`) |
+| MySQL Workbench (opcional) | 8.x | Ejecutar el script SQL y administrar la base de datos con interfaz gráfica |
+
+> **Tomcat 9 obligatorio:** el proyecto usa `javax.servlet`, por lo que no funciona en Tomcat 10/11 sin migrar los imports a `jakarta.*`.
+>
+> **Sin Maven ni Gradle:** los JAR necesarios (`mysql-connector-j-9.1.0.jar` y `jstl-1.2.jar`) y todos los recursos del frontend ya están incluidos en el proyecto.
 
 ---
 
 ## Instalación y configuración
 
+Sigue los pasos en orden. Al terminar tendrás la base de datos creada, el proyecto importado en Eclipse y publicado en Tomcat con tu propia configuración local de MySQL.
+
 ### 1. Crear la base de datos
+
 1. Abre **MySQL Workbench** y conéctate a tu servidor local.
 2. `File > Open SQL Script…` y elige `sql/BD_SABOR_FAMILIA.sql`.
 3. Ejecuta el script (botón del rayo). Se creará la base `BD_SABOR_FAMILIA` con **19 tablas**, **85 procedimientos almacenados** y datos de prueba.
 
-Por consola también funciona:
+Por consola también funciona (si `mysql` está en el `PATH`):
 
 ```bat
 mysql -u root -p < sql\BD_SABOR_FAMILIA.sql
@@ -110,35 +118,100 @@ mysql -u root -p < sql\BD_SABOR_FAMILIA.sql
 > ⚠️ El script **borra y recrea** `BD_SABOR_FAMILIA` si ya existe. Si tienes datos propios, comenta la línea `DROP DATABASE IF EXISTS BD_SABOR_FAMILIA;` antes de ejecutarlo.
 
 ### 2. Importar el proyecto en Eclipse
-1. `File > Import… > General > Existing Projects into Workspace`.
-2. *Select root directory* → carpeta `SABOR_Y_FAMILIA` (o *Select archive file* → el ZIP).
-3. Marca el proyecto **SABOR_Y_FAMILIA** → `Finish`.
 
-### 3. Configurar Java 21 y Tomcat 9
-- **Java 21:** clic derecho en el proyecto → `Properties > Java Build Path > Libraries`. Debe figurar `JRE System Library [JavaSE-21]`.
-- **Tomcat 9:** `Window > Preferences > Server > Runtime Environments > Add… > Apache Tomcat v9.0` y apunta a la carpeta de Tomcat.
-- En el proyecto: `Properties > Targeted Runtimes` → marca **Apache Tomcat v9.0**.
+1. `File > Import… > General > Existing Projects into Workspace`.
+2. En *Select root directory*, elige la carpeta `SABOR_Y_FAMILIA` (la que contiene `.project`; también puedes usar *Select archive file* si tienes un ZIP).
+3. Marca el proyecto **SABOR_Y_FAMILIA** y pulsa `Finish`.
+4. Si aparecen errores en el proyecto, completa los pasos 3 y 5.
+
+### 3. Configurar Java 21 y Apache Tomcat 9
+
+- **JDK 21:** `Window > Preferences > Java > Installed JREs > Add… > Standard VM` y selecciona la carpeta de tu JDK 21. Luego, en el proyecto: `Properties > Java Build Path > Libraries`; debe figurar `JRE System Library [JavaSE-21]`.
+- **Tomcat 9:** `Window > Preferences > Server > Runtime Environments > Add… > Apache Tomcat v9.0` y apunta a la carpeta de Tomcat 9.0.x.
+- En el proyecto: `Properties > Targeted Runtimes` → marca **Apache Tomcat v9.0** → `Apply and Close`.
+- El proyecto ya trae las facetas Java 21 y Dynamic Web Module 4.0 en `.settings/`.
 
 ### 4. Driver JDBC y JSTL
-No requiere acción manual: `mysql-connector-j-9.1.0.jar` y `jstl-1.2.jar` ya están en `src/main/webapp/WEB-INF/lib/` y Eclipse los reconoce como *Web App Libraries*.
 
-### 5. Configurar las credenciales de MySQL
-Abre `src/main/java/util/Conexion.java` y edita **solo estas tres líneas** con tus datos locales:
+No requiere acción manual: `mysql-connector-j-9.1.0.jar` y `jstl-1.2.jar` ya están en `src/main/webapp/WEB-INF/lib/` y Eclipse los reconoce como *Web App Libraries*. Tomcat los carga automáticamente al publicar la aplicación.
 
-```java
-private static final String USUARIO = "root";
-private static final String CLAVE = "TU_CLAVE_DE_MYSQL";
-private static final String BASE_DE_DATOS = "BD_SABOR_FAMILIA";
+### 5. Crear y configurar `database.properties`
+
+Las credenciales **no** se guardan en el código. El repositorio incluye la plantilla `src/main/resources/database.properties.example` (sin credenciales reales); tu archivo local es `src/main/resources/database.properties` y está excluido en `.gitignore`.
+
+**Opción A — desde Eclipse (recomendada):**
+
+1. En **Project Explorer**, expande `src/main/resources`.
+2. Clic derecho en `database.properties.example` → `Copy` (o `Ctrl+C`).
+3. Clic derecho en la carpeta `src/main/resources` → `Paste` (o `Ctrl+V`).
+4. Renombra la copia como `database.properties` (clic derecho → `Rename…` o `F2`).
+5. Ábrelo y escribe tus propios datos:
+
+```properties
+usuario=TU_USUARIO_MYSQL
+clave=TU_CLAVE_MYSQL
+nombre=BD_SABOR_FAMILIA
+servidor=localhost
+puerto=3306
 ```
 
-> El repositorio se publica con el valor de ejemplo `TU_CLAVE_DE_MYSQL`; la contraseña real nunca debe subirse a Git.
+6. Guarda con `Ctrl+S`.
+
+**Opción B — si lo creas fuera de Eclipse** (Explorador de Windows o terminal): copia `database.properties.example` como `database.properties` en `src/main/resources/` y edítalo con tu editor. Después, en Eclipse, selecciona el proyecto **`SABOR_Y_FAMILIA`** en Project Explorer y pulsa **`F5`** (o clic derecho → `Refresh`). Así Eclipse descubre el archivo nuevo y lo copia a `build/classes`.
+
+**Significado de cada propiedad:**
+
+| Propiedad | Obligatoria | Descripción |
+|---|---|---|
+| `usuario` | Sí | Tu usuario de MySQL (por ejemplo, `root` o un usuario propio de la aplicación) |
+| `clave` | Sí | La contraseña de ese usuario |
+| `nombre` | No | Nombre de la base; por defecto `BD_SABOR_FAMILIA` |
+| `servidor` | No | Host de MySQL; por defecto `localhost` |
+| `puerto` | No | Puerto de MySQL; por defecto `3306` |
+
+> **Usa tus propias credenciales:** no reutilices las de otra persona ni escribas contraseñas reales en `database.properties.example`, en el README o en el código. Si quieres un usuario exclusivo para la aplicación, puedes crearlo en MySQL (con permisos sobre `BD_SABOR_FAMILIA`):
+>
+> ```sql
+> CREATE USER 'sabor_app'@'localhost' IDENTIFIED BY 'TU_CLAVE_SEGURA';
+> GRANT SELECT, INSERT, UPDATE, DELETE, EXECUTE ON BD_SABOR_FAMILIA.* TO 'sabor_app'@'localhost';
+> FLUSH PRIVILEGES;
+> ```
+>
+> Luego usa `usuario=sabor_app` y `clave=TU_CLAVE_SEGURA` en tu `database.properties`.
+
+**Cómo llega el archivo a Tomcat:** Eclipse compila `src/main/resources` y copia `database.properties` a `build/classes/database.properties`; al ejecutar **Run on Server**, WTP lo publica automáticamente en `WEB-INF/classes/database.properties` del servidor. Por eso el mismo archivo funciona en las pruebas (`Run As > Java Application`) y en la web desplegada (`Run on Server` o WAR). No edites las copias de `build/` ni las del servidor: edita siempre `src/main/resources/database.properties` y vuelve a publicar.
+
+> **Si acabas de crear el archivo y la app dice que no lo encuentra:** selecciona el proyecto en Project Explorer, pulsa **`F5`** y ejecuta de nuevo **Run on Server sobre el proyecto**. Si aún no aparece, haz `Project > Clean…` sobre `SABOR_Y_FAMILIA`.
+>
+> **Seguridad:** `database.properties` está ignorado por Git (`.gitignore`); nunca lo añadas con `git add -f`. La plantilla `.example` sí se versiona y debe contener solo marcadores de posición.
+>
+> **Otras formas de configurar:** `-Dsf.db.archivo=RUTA` usa un `database.properties` ubicado fuera del proyecto o del WAR; `-Dsf.db.usuario`, `-Dsf.db.clave`, `-Dsf.db.nombre`, `-Dsf.db.servidor` y `-Dsf.db.puerto` sobrescriben los valores del archivo sin recompilar (pensadas para pruebas automatizadas).
 
 ### 6. Comprobar la conexión
-Clic derecho en `src/main/java/test/TestConexion.java` → `Run As > Java Application`. Debe mostrar:
+
+Con el proyecto compilado y `database.properties` guardado, haz clic derecho en `src/main/java/test/TestConexion.java` → `Run As > Java Application`. Debe mostrar:
 
 ```
 OK: conexion exitosa con MySQL.
 ```
+
+Si aparece un error, revisa la tabla de [Problemas frecuentes](#problemas-frecuentes).
+
+### 7. Ejecutar la aplicación con Run on Server
+
+1. Comprueba que el servicio **MySQL** esté iniciado y que `TestConexion` funcione.
+2. En **Project Explorer**, haz clic derecho sobre el **proyecto `SABOR_Y_FAMILIA`** (no sobre un archivo de `Servers`, `build` o `WEB-INF/classes`) → `Run As > Run on Server`.
+3. Selecciona `Apache Tomcat v9.0` (o tu servidor Tomcat 9 configurado) → `Finish`.
+4. Eclipse arranca Tomcat, compila y publica el proyecto automáticamente.
+5. Abre en el navegador: **http://localhost:8080/SABOR_Y_FAMILIA/**
+
+La página inicial redirige a `http://localhost:8080/SABOR_Y_FAMILIA/inicio`.
+
+> **URL correcta:** la aplicación está publicada en el contexto `/SABOR_Y_FAMILIA`, no en la raíz de Tomcat. `http://localhost:8080/` devuelve **404** de Tomcat (es lo esperado).
+>
+> **No ejecutes `Conexion.java` desde el servidor:** el archivo desplegado en `.../WEB-INF/classes/util/Conexion.java` está dentro de `WEB-INF`, que Tomcat protege; abrirlo por URL da 404. Ejecuta siempre **Run on Server sobre el proyecto**.
+>
+> Si el puerto 8080 está ocupado, detén el otro proceso o cambia el puerto en la vista *Servers* (doble clic en el servidor) y usa la URL con el puerto nuevo.
 
 ---
 
@@ -146,17 +219,20 @@ OK: conexion exitosa con MySQL.
 
 | Acción | Cómo ejecutarlo |
 |---|---|
-| Levantar la aplicación | Clic derecho en el proyecto → `Run As > Run on Server > Apache Tomcat v9.0 > Finish` |
-| Abrir la web | `http://localhost:8080/SABOR_Y_FAMILIA/` |
+| Levantar la aplicación | Clic derecho en el proyecto `SABOR_Y_FAMILIA` → `Run As > Run on Server > Apache Tomcat v9.0 > Finish` |
+| Abrir la web | `http://localhost:8080/SABOR_Y_FAMILIA/` (redirige a `/inicio`) |
 | Probar la conexión a MySQL | `Run As > Java Application` sobre `src/main/java/test/TestConexion.java` |
 | Prueba de humo de la capa de datos | `Run As > Java Application` sobre `src/main/java/test/TestModelos.java` (31 comprobaciones; usar sobre una base recién creada, ya que registra pedidos de prueba) |
 | Generar un hash PBKDF2 | `Run As > Java Application` sobre `src/main/java/test/GeneradorHash.java` |
 | Crear la base desde consola | `mysql -u root -p < sql\BD_SABOR_FAMILIA.sql` |
+| Crear la configuración local de la BD | Copiar `src/main/resources/database.properties.example` como `src/main/resources/database.properties` y completar tus datos |
+| Refrescar archivos creados fuera de Eclipse | Seleccionar el proyecto en Project Explorer y pulsar `F5` (o clic derecho → `Refresh`) |
 
-**Opciones de configuración por propiedades de la JVM** (`VM arguments`):
+**Opciones de configuración por propiedades de la JVM** (`VM arguments` en la configuración de ejecución):
 
 - `-Dsf.uploads=RUTA` → cambia la carpeta donde se guardan las fotos subidas desde el panel (por defecto `<carpeta del usuario>/SABOR_FAMILIA_uploads`).
-- `-Dsf.db.usuario`, `-Dsf.db.clave`, `-Dsf.db.nombre`, `-Dsf.db.servidor` → sobrescriben los valores de `Conexion.java` sin recompilar (pensadas para pruebas).
+- `-Dsf.db.archivo=RUTA` → usa un `database.properties` ubicado en otra ruta (por ejemplo, fuera del proyecto o del WAR).
+- `-Dsf.db.usuario`, `-Dsf.db.clave`, `-Dsf.db.nombre`, `-Dsf.db.servidor`, `-Dsf.db.puerto` → sobrescriben los valores de `database.properties` sin recompilar (pensadas para pruebas automatizadas).
 
 ---
 
@@ -181,7 +257,7 @@ OK: conexion exitosa con MySQL.
 ```text
 SABOR_Y_FAMILIA/
 ├─ README.md                          Este archivo
-├─ LEEME.md                           Guía rápida original de puesta en marcha
+├─ LEEME.md                           Guía rápida de puesta en marcha y problemas frecuentes
 ├─ .gitignore
 ├─ .project / .classpath / .settings/ Configuración del proyecto Eclipse (Java 21, Tomcat 9)
 ├─ sql/
@@ -201,10 +277,14 @@ SABOR_Y_FAMILIA/
    │  ├─ tags/                        Etiquetas y funciones EL (<sf:precio>, <sf:estado>, ${sf:fecha(x)})
    │  ├─ util/                        Conexion, Seguridad, Validador, SesionProject, enums…
    │  └─ test/                        TestConexion, TestModelos, GeneradorHash
-   ├─ resources/                      Recursos Java (sin uso por ahora)
+   ├─ resources/
+   │  ├─ database.properties.example  Plantilla versionada (sin credenciales reales)
+   │  ├─ database.properties          Configuración local con tus credenciales (ignorado por Git)
+   │  └─ LEEME.txt                    Nota de la carpeta
    └─ webapp/
       ├─ index.jsp                    Redirige a /inicio
       ├─ css/, js/, fonts/, img/      Recursos estáticos locales (incluye vendor/ y fotos)
+      ├─ META-INF/MANIFEST.MF
       └─ WEB-INF/
          ├─ web.xml, sf.tld           Configuración web y taglib propia
          ├─ lib/                      mysql-connector-j-9.1.0.jar, jstl-1.2.jar
@@ -212,7 +292,7 @@ SABOR_Y_FAMILIA/
          └─ vistas/                   Todas las JSP (público, cliente, trabajador, admin, cuenta)
 ```
 
-Las JSP viven en `WEB-INF/vistas`: no se puede acceder a ellas escribiendo su dirección; siempre pasan por un servlet.
+`database.properties` no se versiona: cada persona crea el suyo a partir de `database.properties.example`. Las JSP viven en `WEB-INF/vistas`: no se puede acceder a ellas escribiendo su dirección; siempre pasan por un servlet.
 
 ### Rutas principales
 
@@ -258,7 +338,7 @@ Las JSP viven en `WEB-INF/vistas`: no se puede acceder a ellas escribiendo su di
 - **Pagos simulados:** no existe pasarela de pago ni banco; no se solicitan ni almacenan datos de tarjeta.
 - **Recuperación de contraseña:** el proyecto no envía correos, por lo que muestra el enlace de recuperación en pantalla. En producción se enviaría por correo.
 - **Antes de publicar el sitio:** elimina el recuadro de cuentas de prueba de `login.jsp`, cambia las contraseñas de las cuentas semilla, usa HTTPS (y marca la cookie de sesión como `secure` en `web.xml`) y considera un pool de conexiones.
-- **Credenciales:** `Conexion.java` no contiene contraseñas reales en el repositorio; cada entorno debe configurar las suyas. El archivo `.gitignore` excluye `build/`, artefactos compilados, archivos de IDE, `.env`, certificados, claves y carpetas de subidas.
+- **Credenciales:** `Conexion.java` no contiene usuarios ni contraseñas; se leen de `src/main/resources/database.properties` (o de la ruta indicada en `-Dsf.db.archivo`), que está excluido en `.gitignore`. La plantilla versionada es `src/main/resources/database.properties.example`, con marcadores de posición. En producción, usa un usuario de MySQL con permisos mínimos sobre `BD_SABOR_FAMILIA` y guarda `database.properties` fuera del proyecto o del WAR. El archivo `.gitignore` excluye además `build/`, artefactos compilados, archivos de IDE, `.env`, certificados, claves y carpetas de subidas.
 - **Despliegue:** el proyecto está pensado para un contenedor de servlets **Tomcat 9 + MySQL 8**. Plataformas serverless orientadas a JavaScript/Next.js (como Vercel) **no ejecutan JSP/Tomcat de forma nativa**; para publicar la web en internet se necesita un hosting que soporte Java EE/Tomcat 9 y una base MySQL accesible, o bien una migración previa de la capa web.
 - **Documentación adicional:**
   - [`LEEME.md`](LEEME.md) — guía rápida de instalación y solución de problemas frecuentes.
@@ -271,11 +351,14 @@ Las JSP viven en `WEB-INF/vistas`: no se puede acceder a ellas escribiendo su di
 
 | Síntoma | Causa / solución |
 |---|---|
-| Pantalla «Algo salió mal» y `Access denied` en consola | Usuario o clave incorrectos en `util/Conexion.java` |
-| `Unknown database 'bd_sabor_familia'` | Falta ejecutar el script SQL |
-| `No se encontró el driver de MySQL` | El JAR debe estar en `WEB-INF/lib` (ya viene incluido) |
-| Errores rojos en `javax.servlet…` | Falta marcar Tomcat 9 en *Targeted Runtimes* |
-| Error 404 al abrir la web | Usa la URL con el nombre del proyecto: `/SABOR_Y_FAMILIA/` |
-| Puerto 8080 ocupado | Cambia el puerto en la vista *Servers* de Eclipse |
-| «Tu sesión expiró o el formulario no es válido» (403) | La página estuvo abierta mucho tiempo; recárgala y reintenta |
-| Tildes raras en MySQL Workbench | Es solo visualización; la base usa `utf8mb4` |
+| En consola: `No se encontro database.properties en el classpath.` o `Falta configurar el usuario y la clave de MySQL.` | El archivo no llegó al classpath. Verifica que exista `src/main/resources/database.properties` con `usuario` y `clave`; selecciona el proyecto en Project Explorer y pulsa **`F5`**; después ejecuta **Run on Server sobre el proyecto**. Si sigue igual, `Project > Clean…` sobre `SABOR_Y_FAMILIA` y vuelve a publicar. |
+| Pantalla «Algo salió mal» (500) | Mira la consola de Tomcat en Eclipse: suele ser `database.properties` ausente (fila anterior), `Access denied` por usuario/clave incorrectos o `Unknown database` por no haber ejecutado el script SQL. |
+| `Access denied for user …` en consola | Usuario o clave incorrectos en `database.properties`; corrige el archivo, guárdalo y republica. |
+| `Unknown database 'bd_sabor_familia'` | Falta ejecutar el script `sql/BD_SABOR_FAMILIA.sql` (paso 1). |
+| `No se encontró el driver de MySQL` | El JAR debe estar en `src/main/webapp/WEB-INF/lib` (ya viene incluido); refresca el proyecto con `F5`. |
+| Errores rojos en `javax.servlet…` | Falta marcar Tomcat 9 en `Properties > Targeted Runtimes` (paso 3). |
+| Error 404 al abrir `http://localhost:8080/` | Es la raíz de Tomcat, sin contexto. Usa **`http://localhost:8080/SABOR_Y_FAMILIA/`**. |
+| Error 404 al abrir `/SABOR_Y_FAMILIA/WEB-INF/classes/util/Conexion.java` | Es normal: `WEB-INF` está protegido por Tomcat. No ejecutes archivos desplegados; usa **Run on Server sobre el proyecto**. |
+| Puerto 8080 ocupado | Detén el proceso que lo usa o cambia el puerto en la vista *Servers* de Eclipse (doble clic en el servidor). |
+| «Tu sesión expiró o el formulario no es válido» (403) | La página estuvo abierta mucho tiempo; recárgala y reintenta. |
+| Tildes raras en MySQL Workbench | Es solo visualización; la base usa `utf8mb4`. |
