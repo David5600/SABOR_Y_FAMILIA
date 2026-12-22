@@ -1,0 +1,9 @@
+<%-- Dibuja un grafico. Variables: gId, gTipo (bar|line|doughnut), gFilas, gMonto (true = usar monto, false = cantidad), gMoneda, gHorizontal, gTitulo --%>
+<c:choose>
+<c:when test="${empty gFilas}"><div class="tabla-vacia py-5"><i class="bi bi-bar-chart"></i>Sin datos en este periodo</div></c:when>
+<c:otherwise>
+<div class="grafico-caja"><canvas id="${gId}" data-chart="${gTipo}" data-moneda="${gMoneda}" data-horizontal="${gHorizontal}" data-titulo="<c:out value='${gTitulo}'/>" role="img" aria-label="<c:out value='${gTitulo}'/>"
+	data-labels="<c:forEach var='f' items='${gFilas}' varStatus='s'><c:out value="${fn:replace(f.etiqueta, '|', '/')}"/><c:if test="${not s.last}">|</c:if></c:forEach>"
+	data-values="<c:forEach var='f' items='${gFilas}' varStatus='s'>${gMonto ? f.monto : f.cantidad}<c:if test="${not s.last}">,</c:if></c:forEach>"></canvas></div>
+</c:otherwise>
+</c:choose>

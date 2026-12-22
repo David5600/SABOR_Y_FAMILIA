@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="ctx" content="${ctx}">
+<meta name="csrf" content="<c:out value='${csrf}'/>">
+<meta name="description" content="<c:out value='${cfg.nombre_restaurante}'/>: comida peruana casera. Pide delivery, recoge en el local o reserva tu mesa.">
+<title><c:out value="${titulo}"/> · <c:out value="${cfg.nombre_restaurante}" default="Sabor &amp; Familia"/></title>
+<link rel="icon" type="image/svg+xml" href="${ctx}/img/favicon.svg">
+<link rel="stylesheet" href="${ctx}/css/vendor/bootstrap.min.css">
+<link rel="stylesheet" href="${ctx}/css/vendor/bootstrap-icons.min.css">
+<link rel="stylesheet" href="${ctx}/css/estilos.css">
+</head>
+<body>
+<a class="saltar-contenido" href="#contenido">Saltar al contenido</a>
+<div class="franja-superior d-none d-md-block">
+	<div class="container d-flex justify-content-between flex-wrap gap-2">
+		<span><i class="bi bi-clock me-1"></i><c:out value="${cfg.horario_texto}"/></span>
+		<span><i class="bi bi-telephone me-1"></i><c:out value="${cfg.telefono}"/> &nbsp;·&nbsp; <i class="bi bi-geo-alt me-1"></i><c:out value="${cfg.direccion}"/></span>
+	</div>
+</div>
+<nav class="navbar navbar-expand-lg navbar-sf sticky-top" aria-label="Navegación principal">
+	<div class="container">
+		<a class="navbar-brand" href="${ctx}/inicio">
+			<img src="${ctx}/img/logo.svg" alt="" width="44" height="44">
+			<span><c:out value="${cfg.nombre_restaurante}" default="Sabor &amp; Familia"/><small>COMIDA PERUANA CASERA</small></span>
+		</a>
+		<div class="d-flex align-items-center gap-2 order-lg-3">
+			<a class="boton-carrito" href="${ctx}/carrito" aria-label="Ver carrito"><i class="bi bi-bag-heart"></i><span class="contador" data-vacio="${carritoCantidad > 0 ? 'false' : 'true'}">${carritoCantidad}</span></a>
+			<button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir menú"><i class="bi bi-list fs-1"></i></button>
+		</div>
+		<div class="collapse navbar-collapse order-lg-2" id="menuPrincipal">
+			<ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+				<li class="nav-item"><a class="nav-link ${nav == 'inicio' ? 'activo' : ''}" href="${ctx}/inicio">Inicio</a></li>
+				<li class="nav-item"><a class="nav-link ${nav == 'nosotros' ? 'activo' : ''}" href="${ctx}/nosotros">Nosotros</a></li>
+				<li class="nav-item"><a class="nav-link ${nav == 'menu' ? 'activo' : ''}" href="${ctx}/menu">Menú</a></li>
+				<li class="nav-item"><a class="nav-link ${nav == 'promociones' ? 'activo' : ''}" href="${ctx}/promociones">Promociones</a></li>
+				<li class="nav-item"><a class="nav-link ${nav == 'contacto' ? 'activo' : ''}" href="${ctx}/contacto">Contacto</a></li>
+			</ul>
+			<div class="d-flex align-items-center gap-2 mb-2 mb-lg-0">
+				<c:choose>
+				<c:when test="${not empty yo}">
+					<div class="dropdown">
+						<button class="btn p-0 d-flex align-items-center gap-2 border-0" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Mi cuenta">
+							<span class="avatar"><c:out value="${sf:iniciales(yo.nombreCompleto)}"/></span>
+							<span class="d-none d-xl-inline fw-500 small">Hola, <c:out value="${sf:primerNombre(yo.nombres)}"/></span><i class="bi bi-chevron-down small"></i>
+						</button>
+						<ul class="dropdown-menu dropdown-menu-end">
+							<c:if test="${yo.administrador}"><li><a class="dropdown-item" href="${ctx}/admin/dashboard"><i class="bi bi-speedometer2"></i>Panel de administración</a></li></c:if>
+							<c:if test="${yo.trabajador}"><li><a class="dropdown-item" href="${ctx}/trabajador/pedidos"><i class="bi bi-receipt"></i>Panel de pedidos</a></li></c:if>
+							<c:if test="${yo.cliente}"><li><a class="dropdown-item" href="${ctx}/cliente/pedidos"><i class="bi bi-receipt"></i>Mis pedidos</a></li></c:if>
+							<li><a class="dropdown-item" href="${ctx}/cuenta/perfil"><i class="bi bi-person-gear"></i>Mis datos</a></li>
+							<li><hr class="dropdown-divider"></li>
+							<li><form action="${ctx}/logout" method="post"><%@ include file="/WEB-INF/fragmentos/csrf.jspf" %><button class="dropdown-item" type="submit"><i class="bi bi-box-arrow-right"></i>Cerrar sesión</button></form></li>
+						</ul>
+					</div>
+				</c:when>
+				<c:otherwise>
+					<a class="btn btn-sf-outline btn-sm" href="${ctx}/login">Iniciar sesión</a>
+					<a class="btn btn-sf btn-sm" href="${ctx}/registro">Registrarse</a>
+				</c:otherwise>
+				</c:choose>
+			</div>
+		</div>
+	</div>
+</nav>
+<%@ include file="/WEB-INF/fragmentos/mensajes.jspf" %>
+<main id="contenido">

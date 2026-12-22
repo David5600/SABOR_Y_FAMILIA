@@ -1,0 +1,9 @@
+		</main>
+	</div>
+</div>
+<script defer src="${ctx}/js/vendor/bootstrap.bundle.min.js"></script>
+<script defer src="${ctx}/js/vendor/chart.umd.js"></script>
+<script defer src="${ctx}/js/app.js"></script>
+<script defer src="${ctx}/js/admin.js"></script>
+</body>
+</html>

@@ -1,0 +1,6 @@
+<c:if test="${not empty flashOk or not empty flashError}">
+<div class="toast-zona" role="region" aria-label="Avisos">
+	<c:if test="${not empty flashOk}"><div class="aviso-flotante" data-auto-cerrar role="status"><i class="bi bi-check-circle-fill"></i><div><c:out value="${flashOk}"/></div></div></c:if>
+	<c:if test="${not empty flashError}"><div class="aviso-flotante error" data-auto-cerrar role="alert"><i class="bi bi-exclamation-octagon-fill"></i><div><c:out value="${flashError}"/></div></div></c:if>
+</div>
+</c:if>

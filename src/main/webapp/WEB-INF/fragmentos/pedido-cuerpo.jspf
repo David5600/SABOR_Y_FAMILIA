@@ -1,0 +1,128 @@
+<%-- Detalle de un pedido. Requiere: ${pedido} y ${panel} (cliente | trabajador | admin) --%>
+<c:set var="pasos" value="${pedido.modalidad == 'DELIVERY' ? 'PENDIENTE,CONFIRMADO,EN_PREPARACION,LISTO,EN_CAMINO,ENTREGADO' : 'PENDIENTE,CONFIRMADO,EN_PREPARACION,LISTO,ENTREGADO'}"/>
+<c:set var="idxActual" value="-1"/>
+<c:forEach var="s" items="${fn:split(pasos, ',')}" varStatus="st"><c:if test="${s == pedido.estado}"><c:set var="idxActual" value="${st.index}"/></c:if></c:forEach>
+<c:set var="urlAcciones" value="${panel == 'admin' ? '/admin/pedidos' : (panel == 'trabajador' ? '/trabajador/pedidos' : '/cliente/pedidos')}"/>
+
+<div class="row g-4">
+	<div class="col-lg-8">
+		<div class="tarjeta mb-4">
+			<div class="d-flex justify-content-between align-items-start flex-wrap gap-2 mb-3">
+				<div><div class="text-gris small">Pedido</div><h2 class="h3 m-0"><c:out value="${pedido.codigo}"/></h2><small class="text-gris">Realizado el <c:out value="${sf:fechaHora(pedido.fechaPedido)}"/></small></div>
+				<div class="text-end"><sf:estado valor="${pedido.estado}"/><div class="mt-2"><span class="etiqueta-modalidad"><i class="bi ${sf:iconoModalidad(pedido.modalidad)}"></i><c:out value="${sf:etiquetaModalidad(pedido.modalidad)}"/></span></div></div>
+			</div>
+			<c:choose>
+				<c:when test="${pedido.estado == 'CANCELADO'}"><div class="progreso-pedido cancelado mb-2"><c:forEach var="s" items="${fn:split(pasos, ',')}"><span></span></c:forEach></div><div class="text-danger small fw-500"><i class="bi bi-x-circle"></i> Este pedido fue cancelado</div></c:when>
+				<c:otherwise>
+					<div class="progreso-pedido mb-2"><c:forEach var="s" items="${fn:split(pasos, ',')}" varStatus="st"><span class="${st.index <= idxActual ? 'on' : ''}" title="${sf:etiquetaEstado(s)}"></span></c:forEach></div>
+					<div class="d-none d-md-flex justify-content-between small text-gris"><c:forEach var="s" items="${fn:split(pasos, ',')}" varStatus="st"><span class="${st.index == idxActual ? 'fw-600 text-granate' : ''}"><c:out value="${sf:etiquetaEstado(s)}"/></span></c:forEach></div>
+					<div class="d-md-none small fw-600 text-granate">Estado actual: <c:out value="${sf:etiquetaEstado(pedido.estado)}"/></div>
+				</c:otherwise>
+			</c:choose>
+		</div>
+
+		<div class="tarjeta mb-4">
+			<h3 class="h5 mb-3">Platos del pedido</h3>
+			<div class="table-responsive"><table class="table tabla-pedido align-middle mb-0">
+				<thead><tr><th>Plato</th><th class="text-end">Precio</th><th class="text-center">Cant.</th><th class="text-end">Subtotal</th></tr></thead>
+				<tbody><c:forEach var="d" items="${pedido.detalle}">
+					<tr><td><div class="d-flex align-items-center gap-3"><div style="width:56px;height:44px;border-radius:8px;overflow:hidden;background:var(--sf-crema-oscuro);flex:none"><sf:imagen ruta="${d.imagen}" alt="${d.nombreProducto}"/></div><strong><c:out value="${d.nombreProducto}"/></strong></div></td>
+					<td class="text-end"><sf:precio valor="${d.precioUnitario}"/></td><td class="text-center">${d.cantidad}</td><td class="text-end fw-600"><sf:precio valor="${d.subtotal}"/></td></tr>
+				</c:forEach></tbody>
+			</table></div>
+			<div class="mt-3 ms-auto" style="max-width:320px">
+				<div class="linea-resumen"><span>Subtotal</span><span><sf:precio valor="${pedido.subtotal}"/></span></div>
+				<c:if test="${pedido.descuento.signum() > 0}"><div class="linea-resumen text-success"><span>Descuento<c:if test="${not empty pedido.codigoCupon}"> (<c:out value="${pedido.codigoCupon}"/>)</c:if></span><span>- <sf:precio valor="${pedido.descuento}"/></span></div></c:if>
+				<c:if test="${pedido.modalidad == 'DELIVERY'}"><div class="linea-resumen"><span>Costo de envío</span><span><sf:precio valor="${pedido.costoEnvio}"/></span></div></c:if>
+				<div class="linea-resumen total"><span>Total</span><span><sf:precio valor="${pedido.total}"/></span></div>
+			</div>
+		</div>
+
+		<div class="tarjeta">
+			<h3 class="h5 mb-3">Seguimiento</h3>
+			<ul class="linea-tiempo">
+				<c:forEach var="h" items="${pedido.historial}" varStatus="st">
+					<li class="${h.estado == 'CANCELADO' ? 'cancelado' : (st.last and not pedido.finalizado ? 'actual' : 'hecho')}">
+						<span class="punto"><i class="bi ${h.estado == 'CANCELADO' ? 'bi-x' : 'bi-check'}"></i></span>
+						<div class="d-flex justify-content-between flex-wrap gap-1"><strong><c:out value="${sf:etiquetaEstado(h.estado)}"/></strong><small class="text-gris"><c:out value="${sf:fechaHora(h.fecha)}"/></small></div>
+						<small class="text-gris"><c:out value="${h.comentario}"/><c:if test="${panel != 'cliente' and not empty h.usuario}"> · <c:out value="${h.usuario}"/></c:if></small>
+					</li>
+				</c:forEach>
+			</ul>
+		</div>
+	</div>
+
+	<div class="col-lg-4">
+		<c:if test="${panel != 'cliente'}">
+		<div class="tarjeta mb-4">
+			<h3 class="h5 mb-3">Actualizar estado</h3>
+			<c:choose>
+				<c:when test="${pedido.finalizado}"><p class="text-gris mb-0"><i class="bi bi-lock"></i> El pedido ya está finalizado y no admite más cambios.</p></c:when>
+				<c:otherwise>
+					<form action="${ctx}${urlAcciones}" method="post">
+						<%@ include file="/WEB-INF/fragmentos/csrf.jspf" %><input type="hidden" name="id" value="${pedido.id}">
+						<label class="form-label" for="comentario">Comentario (opcional)</label>
+						<input class="form-control mb-3" id="comentario" name="comentario" maxlength="200" placeholder="Ej. Sin ají, entregar en portería">
+						<div class="d-grid gap-2">
+							<c:forEach var="e" items="${pedido.siguientesEstados}">
+								<c:choose>
+									<c:when test="${e.codigo == 'CANCELADO'}"><button class="btn btn-outline-danger" type="submit" name="nuevo" value="CANCELADO" data-confirm-boton="1"><i class="bi bi-x-circle"></i> Cancelar pedido</button></c:when>
+									<c:otherwise><button class="btn btn-sf" type="submit" name="nuevo" value="${e.codigo}"><i class="bi bi-arrow-right-circle"></i> Pasar a “<c:out value="${e.etiqueta}"/>”</button></c:otherwise>
+								</c:choose>
+							</c:forEach>
+						</div>
+					</form>
+				</c:otherwise>
+			</c:choose>
+		</div>
+		<div class="tarjeta mb-4">
+			<h3 class="h5 mb-3">Cliente</h3>
+			<div class="d-flex align-items-center gap-3 mb-2"><span class="avatar"><c:out value="${sf:iniciales(pedido.cliente)}"/></span><strong><c:out value="${pedido.cliente}"/></strong></div>
+			<div class="small"><i class="bi bi-telephone me-1 text-gris"></i><c:out value="${pedido.telefonoCliente}"/></div>
+			<div class="small"><i class="bi bi-envelope me-1 text-gris"></i><c:out value="${pedido.correo}"/></div>
+		</div>
+		</c:if>
+
+		<div class="tarjeta mb-4">
+			<h3 class="h5 mb-3"><i class="bi ${sf:iconoModalidad(pedido.modalidad)} text-granate me-1"></i> <c:out value="${sf:etiquetaModalidad(pedido.modalidad)}"/></h3>
+			<c:choose>
+				<c:when test="${pedido.modalidad == 'DELIVERY'}">
+					<dl class="mb-0 small">
+						<dt>Dirección</dt><dd><c:out value="${pedido.direccion}"/></dd>
+						<dt>Zona</dt><dd><c:out value="${pedido.zona}"/> <c:if test="${pedido.tiempoEstimadoMin != null}"><span class="text-gris">· aprox. ${pedido.tiempoEstimadoMin} min</span></c:if></dd>
+						<c:if test="${not empty pedido.referenciaEntrega}"><dt>Referencia</dt><dd><c:out value="${pedido.referenciaEntrega}"/></dd></c:if>
+						<dt>Teléfono de contacto</dt><dd><c:out value="${pedido.telefonoEntrega}"/></dd>
+						<c:if test="${pedido.fechaSalida != null}"><dt>Salió a reparto</dt><dd><c:out value="${sf:fechaHora(pedido.fechaSalida)}"/></dd></c:if>
+						<c:if test="${pedido.fechaEntrega != null}"><dt>Entregado</dt><dd class="mb-0"><c:out value="${sf:fechaHora(pedido.fechaEntrega)}"/></dd></c:if>
+					</dl>
+				</c:when>
+				<c:when test="${pedido.modalidad == 'RECOJO'}">
+					<p class="mb-1 small">Recojo programado para</p><p class="fs-5 fw-600 text-granate mb-0"><c:out value="${sf:fechaHora(pedido.fechaRecojo)}"/></p>
+					<small class="text-gris">En <c:out value="${cfg.direccion}"/></small>
+				</c:when>
+				<c:otherwise>
+					<p class="mb-0"><span class="cifra-destacada">${pedido.numeroMesa}</span> <span class="text-gris ms-1">Mesa <c:if test="${pedido.capacidadMesa != null}">· para ${pedido.capacidadMesa} personas</c:if></span></p>
+				</c:otherwise>
+			</c:choose>
+			<c:if test="${not empty pedido.observaciones}"><hr><div class="small"><strong>Observaciones:</strong> <c:out value="${pedido.observaciones}"/></div></c:if>
+		</div>
+
+		<div class="comprobante mb-4">
+			<div class="d-flex justify-content-between align-items-start mb-2"><h3 class="h5 m-0">Pago</h3><c:if test="${pedido.estadoPago == 'PAGADO'}"><span class="sello-pagado"><i class="bi bi-patch-check-fill"></i> PAGADO</span></c:if></div>
+			<dl class="mb-0 small">
+				<dt>Método</dt><dd><i class="bi ${sf:iconoMetodo(pedido.metodoPago)} me-1"></i><c:out value="${sf:etiquetaMetodo(pedido.metodoPago)}"/></dd>
+				<dt>Importe</dt><dd><strong><sf:precio valor="${pedido.total}"/></strong></dd>
+				<dt>Estado</dt><dd><sf:estado valor="${pedido.estadoPago}" tipo="pago"/><c:if test="${pedido.metodoPago == 'EFECTIVO' and pedido.estadoPago == 'PENDIENTE'}"> <span class="text-gris">se cobra al entregar</span></c:if></dd>
+				<dt>Código de operación</dt><dd><span class="codigo-operacion"><c:out value="${pedido.codigoOperacion}"/></span></dd>
+				<c:if test="${not empty pedido.referenciaPago}"><dt>Referencia</dt><dd><c:out value="${pedido.referenciaPago}"/></dd></c:if>
+				<c:if test="${pedido.fechaPago != null}"><dt>Fecha de pago</dt><dd class="mb-0"><c:out value="${sf:fechaHora(pedido.fechaPago)}"/></dd></c:if>
+			</dl>
+			<div class="small text-gris mt-2"><i class="bi bi-info-circle"></i> Pago simulado: no se realizó ningún cobro real.</div>
+		</div>
+
+		<c:if test="${panel == 'cliente' and pedido.cancelablePorCliente}">
+			<form action="${ctx}/cliente/pedidos" method="post" data-confirm="¿Seguro que quieres cancelar este pedido?"><%@ include file="/WEB-INF/fragmentos/csrf.jspf" %><input type="hidden" name="id" value="${pedido.id}"><input type="hidden" name="accion" value="cancelar"><button class="btn btn-outline-danger w-100" type="submit"><i class="bi bi-x-circle"></i> Cancelar mi pedido</button></form>
+			<p class="small text-gris mt-2">Puedes cancelar mientras el restaurante no lo haya confirmado.</p>
+		</c:if>
+	</div>
+</div>

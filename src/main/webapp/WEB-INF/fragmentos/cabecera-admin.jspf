@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="ctx" content="${ctx}">
+<meta name="csrf" content="<c:out value='${csrf}'/>">
+<title><c:out value="${tituloPagina}"/> · Administración</title>
+<link rel="icon" type="image/svg+xml" href="${ctx}/img/favicon.svg">
+<link rel="stylesheet" href="${ctx}/css/vendor/bootstrap.min.css">
+<link rel="stylesheet" href="${ctx}/css/vendor/bootstrap-icons.min.css">
+<link rel="stylesheet" href="${ctx}/css/estilos.css">
+</head>
+<body>
+<a class="saltar-contenido" href="#contenido">Saltar al contenido</a>
+<div class="admin-app">
+	<aside class="admin-lateral" aria-label="Menú de administración">
+		<a class="marca" href="${ctx}/admin/dashboard"><img src="${ctx}/img/logo.svg" alt="" width="38" height="38"><span><c:out value="${cfg.nombre_restaurante}"/><small>Administración</small></span></a>
+		<nav>
+			<div class="grupo">Principal</div>
+			<a class="item ${seccion == 'dashboard' ? 'activo' : ''}" href="${ctx}/admin/dashboard"><i class="bi bi-speedometer2"></i>Panel de control</a>
+			<a class="item ${seccion == 'pedidos' ? 'activo' : ''}" href="${ctx}/admin/pedidos"><i class="bi bi-receipt"></i>Pedidos</a>
+			<a class="item ${seccion == 'pagos' ? 'activo' : ''}" href="${ctx}/admin/pagos"><i class="bi bi-credit-card-2-front"></i>Pagos</a>
+			<div class="grupo">Carta</div>
+			<a class="item ${seccion == 'platos' ? 'activo' : ''}" href="${ctx}/admin/platos"><i class="bi bi-egg-fried"></i>Platos</a>
+			<a class="item ${seccion == 'categorias' ? 'activo' : ''}" href="${ctx}/admin/categorias"><i class="bi bi-tags"></i>Categorías</a>
+			<a class="item ${seccion == 'inventario' ? 'activo' : ''}" href="${ctx}/admin/inventario"><i class="bi bi-boxes"></i>Inventario</a>
+			<a class="item ${seccion == 'promociones' ? 'activo' : ''}" href="${ctx}/admin/promociones"><i class="bi bi-megaphone"></i>Promociones</a>
+			<div class="grupo">Local</div>
+			<a class="item ${seccion == 'mesas' ? 'activo' : ''}" href="${ctx}/admin/mesas"><i class="bi bi-grid-3x3-gap"></i>Mesas</a>
+			<a class="item ${seccion == 'delivery' ? 'activo' : ''}" href="${ctx}/admin/delivery"><i class="bi bi-bicycle"></i>Delivery</a>
+			<div class="grupo">Personas</div>
+			<a class="item ${seccion == 'usuarios' ? 'activo' : ''}" href="${ctx}/admin/usuarios"><i class="bi bi-people"></i>Clientes</a>
+			<a class="item ${seccion == 'trabajadores' ? 'activo' : ''}" href="${ctx}/admin/trabajadores"><i class="bi bi-person-badge"></i>Trabajadores</a>
+			<div class="grupo">Análisis</div>
+			<a class="item ${seccion == 'reportes' ? 'activo' : ''}" href="${ctx}/admin/reportes"><i class="bi bi-bar-chart-line"></i>Reportes</a>
+			<a class="item ${seccion == 'configuracion' ? 'activo' : ''}" href="${ctx}/admin/configuracion"><i class="bi bi-gear"></i>Configuración</a>
+		</nav>
+		<div class="pie-lateral">
+			<div class="mb-2"><i class="bi bi-person-circle me-1"></i><c:out value="${yo.nombreCompleto}"/></div>
+			<div class="d-flex gap-2 flex-wrap">
+				<a class="btn btn-sm btn-outline-light" href="${ctx}/inicio" target="_blank" rel="noopener"><i class="bi bi-box-arrow-up-right"></i> Ver web</a>
+				<a class="btn btn-sm btn-outline-light" href="${ctx}/cuenta/perfil"><i class="bi bi-person-gear"></i></a>
+				<form action="${ctx}/logout" method="post" class="m-0"><%@ include file="/WEB-INF/fragmentos/csrf.jspf" %><button class="btn btn-sm btn-ambar" type="submit"><i class="bi bi-box-arrow-right"></i> Salir</button></form>
+			</div>
+		</div>
+	</aside>
+	<div class="admin-cortina"></div>
+	<div class="admin-principal">
+		<header class="admin-superior">
+			<button id="btn-menu-admin" class="btn btn-sm btn-outline-secondary d-lg-none" type="button" aria-label="Abrir menú"><i class="bi bi-list fs-5"></i></button>
+			<h1><c:out value="${tituloPagina}"/></h1>
+			<span class="text-gris small d-none d-md-inline"><i class="bi bi-calendar3 me-1"></i><c:out value="${sf:fechaLarga(hoy)}"/></span>
+		</header>
+		<%@ include file="/WEB-INF/fragmentos/mensajes.jspf" %>
+		<main class="admin-contenido" id="contenido">

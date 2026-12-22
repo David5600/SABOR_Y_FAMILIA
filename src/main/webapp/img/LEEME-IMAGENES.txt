@@ -1,0 +1,49 @@
+CARPETA DE IMAGENES - SABOR & FAMILIA
+=====================================
+
+Las imagenes del proyecto son fotografias reales con licencia libre obtenidas de
+Wikimedia Commons, recortadas y redimensionadas a las medidas del sitio. Todas se
+guardan como archivos .jpg dentro de esta carpeta, por lo que el sitio funciona sin
+depender de enlaces externos.
+
+Creditos y licencias
+--------------------
+Consulta el archivo CREDITOS-IMAGENES.txt de esta misma carpeta: incluye, para cada
+archivo, la obra original, su autor, la licencia y el enlace a Wikimedia Commons.
+Si reutilizas estas imagenes fuera del proyecto debes conservar la atribucion y
+respetar la licencia (CC BY, CC BY-SA, CC0 o dominio publico).
+
+Estructura
+----------
+img/logo.svg, img/favicon.svg, img/placeholder.svg ... logotipo, icono y respaldo
+img/banner/banner-1.jpg, banner-2.jpg, banner-3.jpg .. carrusel de la portada (1600x700)
+img/categorias/<categoria>.jpg ...................... tarjeta de cada categoria (600x400)
+img/platos/<categoria>/<plato>.jpg .................. foto principal (800x600, 4:3, <300 KB)
+img/platos/<categoria>/<plato>-2.jpg, -3.jpg ........ fotos de galeria (800x600)
+img/promociones/bienvenida.jpg, familia.jpg, verano.jpg ... promociones (800x400)
+
+Medida sugerida para fotos de platos: 800x600 px (formato 4:3), peso menor a 300 KB.
+
+NOTA DE ACTUALIZACION (22/12/2026)
+----------------------------------
+Se reemplazaron todas las imagenes provisionales .svg por fotografias reales en .jpg y
+se actualizaron las rutas en sql/BD_SABOR_FAMILIA.sql, en la base de datos activa y en
+las vistas inicio.jsp y nosotros.jsp (banners). Los cinco platos que antes usaban
+imagenes externas (Arroz tapado, Rocoto relleno arequipeño, Pollo a la brasa,
+Tallarines a la huancaína con bistec y Sudado de pescado) ya tienen su foto local en
+img/platos/... y funcionan sin conexion a Internet.
+
+Como reemplazar una foto
+------------------------
+OPCION A (recomendada) - desde el panel de administracion:
+  1. Entra como administrador -> Platos -> Editar (lapiz).
+  2. En "Fotografia principal" sube un JPG, PNG o WEBP (maximo 3 MB).
+  3. Para el carrusel del plato usa "Galeria": agrega mas fotos del mismo plato.
+  Las fotos subidas se guardan en la carpeta indicada en util/Config.java (por defecto
+  <tu carpeta de usuario>/SABOR_FAMILIA_uploads) y NO se pierden al limpiar o reiniciar Tomcat.
+
+OPCION B - reemplazando archivos:
+  Copia tu foto dentro de la carpeta del plato con el mismo nombre y extension .jpg
+  (o cambia la ruta desde el panel, campo "Ruta de imagen"). Atencion: si Eclipse hace
+  "Clean" del servidor, solo se conserva lo que esta en src/main/webapp/img (no lo que
+  se copio dentro de la carpeta de despliegue).

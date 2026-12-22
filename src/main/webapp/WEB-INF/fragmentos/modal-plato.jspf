@@ -1,0 +1,32 @@
+<div class="modal fade modal-plato" id="modalPlato" tabindex="-1" aria-labelledby="modal-nombre" aria-hidden="true">
+	<div class="modal-dialog modal-dialog-centered modal-lg">
+		<div class="modal-content">
+			<button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+			<div class="row g-0">
+				<div class="col-md-6"><div class="galeria" id="modal-galeria"></div></div>
+				<div class="col-md-6">
+					<div class="detalle">
+						<span class="plato-cat text-gris small text-uppercase" id="modal-categoria"></span>
+						<h2 class="h3 mt-1" id="modal-nombre"></h2>
+						<div class="mb-3"><span class="badge-estado" id="modal-disponibilidad"></span> <small class="text-warning-emphasis ms-1 fw-500" id="modal-stock"></small></div>
+						<p class="text-gris flex-grow-1" id="modal-descripcion"></p>
+						<div class="precio fs-2 mb-3" id="modal-precio"></div>
+						<form action="${ctx}/carrito" method="post" class="js-agregar m-0" id="modal-controles">
+							<%@ include file="/WEB-INF/fragmentos/csrf.jspf" %>
+							<input type="hidden" name="accion" value="agregar"><input type="hidden" name="id" id="modal-id" value="">
+							<input type="hidden" name="volver" value="menu">
+							<div class="d-flex align-items-center gap-3 flex-wrap">
+								<div class="selector-cantidad">
+									<button type="button" data-paso="-1" aria-label="Menos"><i class="bi bi-dash"></i></button>
+									<input type="number" name="cantidad" id="modal-cantidad" value="1" min="1" max="20" aria-label="Cantidad">
+									<button type="button" data-paso="1" aria-label="Más"><i class="bi bi-plus"></i></button>
+								</div>
+								<button class="btn btn-sf flex-grow-1" type="submit" id="modal-agregar"><i class="bi bi-bag-plus me-1"></i> Agregar al carrito</button>
+							</div>
+						</form>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+</div>

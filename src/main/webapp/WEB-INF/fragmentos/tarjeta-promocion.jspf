@@ -1,0 +1,11 @@
+<article class="promo-card">
+	<div class="promo-img"><sf:imagen ruta="${pr.imagen}" alt="${pr.titulo}"/><span class="sello"><c:out value="${pr.etiquetaDescuento}"/></span></div>
+	<div class="promo-cuerpo">
+		<h3 class="h5"><c:out value="${pr.titulo}"/></h3>
+		<p class="text-gris small flex-grow-1"><c:out value="${pr.descripcion}"/></p>
+		<div class="d-flex align-items-center justify-content-between flex-wrap gap-2">
+			<span class="cupon"><i class="bi bi-ticket-perforated"></i><c:out value="${pr.codigo}"/></span>
+			<small class="text-gris"><c:if test="${pr.minimoCompra.signum() > 0}">Desde <c:out value="${sf:dinero(pr.minimoCompra)}"/> · </c:if>Hasta el <c:out value="${sf:fecha(pr.fechaFin)}"/></small>
+		</div>
+	</div>
+</article>

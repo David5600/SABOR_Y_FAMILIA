@@ -1,0 +1,885 @@
+﻿CREDITOS DE LAS IMAGENES - SABOR & FAMILIA
+==========================================
+
+Todas las fotografias de este proyecto provienen de Wikimedia Commons
+(https://commons.wikimedia.org) y se usan bajo sus respectivas licencias libres.
+
+Las imagenes originales fueron recortadas (encuadre) y redimensionadas a las medidas
+del proyecto (platos 800x600, categorias 600x400, banners 1600x700, promociones 800x400)
+y guardadas en formato JPEG. Se trata de obras derivadas: cuando la licencia original es
+CC BY-SA, la version recortada se distribuye bajo la misma licencia.
+
+Atribucion por archivo: se indica el archivo local, la obra original en Wikimedia Commons,
+su autor, la licencia y el enlace a la ficha de origen.
+
+
+### Platos (125)
+
+platos/bebidas/agua-mineral.jpg
+  Obra original : File:Kirkland Signature Drinking Water 1.5L 20050508.jpg
+  Autor         : Original uploader was Jm51 at en.wikipedia
+  Licencia      : CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/)
+  Fuente        : https://commons.wikimedia.org/wiki/File:Kirkland_Signature_Drinking_Water_1.5L_20050508.jpg
+
+platos/bebidas/agua-mineral-2.jpg
+  Obra original : File:Sinulog Bottled Water.jpg
+  Autor         : Bim24
+  Licencia      : CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+  Fuente        : https://commons.wikimedia.org/wiki/File:Sinulog_Bottled_Water.jpg
+
+platos/bebidas/agua-mineral-3.jpg
+  Obra original : File:Water bottle in room.jpg
+  Autor         : LilGoober4u
+  Licencia      : CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+  Fuente        : https://commons.wikimedia.org/wiki/File:Water_bottle_in_room.jpg
+
+platos/bebidas/cerveza-cusquena.jpg
+  Obra original : File:Cerveza Cusqueña (43341876372).jpg
+  Autor         : # Jorge Brazilian # from Rio de Janeiro, Brazil
+  Licencia      : CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/)
+  Fuente        : https://commons.wikimedia.org/wiki/File:Cerveza_Cusque%C3%B1a_(43341876372).jpg
+
+platos/bebidas/cerveza-cusquena-2.jpg
+  Obra original : File:Cusqueña lata (3135888301).jpg
+  Autor         : ShashiBellamkonda from Potomac, USA
+  Licencia      : CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/)
+  Fuente        : https://commons.wikimedia.org/wiki/File:Cusque%C3%B1a_lata_(3135888301).jpg
+
+platos/bebidas/cerveza-cusquena-3.jpg
+  Obra original : File:Cusqueña (8943665761).jpg
+  Autor         : FranPF
+  Licencia      : CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0/)
+  Fuente        : https://commons.wikimedia.org/wiki/File:Cusque%C3%B1a_(8943665761).jpg
+
+platos/bebidas/chicha-morada-jarra-1-l.jpg
+  Obra original : File:Chicha Morada 2017.jpg
+  Autor         : young shanahan from Bogotá, Colombia
+  Licencia      : CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/)
+  Fuente        : https://commons.wikimedia.org/wiki/File:Chicha_Morada_2017.jpg
+
+platos/bebidas/chicha-morada-jarra-1-l-2.jpg
+  Obra original : File:Chicha Morada from Lima Peruvian at Off the Grid- Fort Mason Center.jpg
+  Autor         : Gary Stevens
+  Licencia      : CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/)
+  Fuente        : https://commons.wikimedia.org/wiki/File:Chicha_Morada_from_Lima_Peruvian_at_Off_the_Grid-_Fort_Mason_Center.jpg
+
+platos/bebidas/chicha-morada-jarra-1-l-3.jpg
+  Obra original : File:Chicha morada.jpg
+  Autor         : August Dominus
+  Licencia      : CC0 (https://creativecommons.org/publicdomain/zero/1.0/)
+  Fuente        : https://commons.wikimedia.org/wiki/File:Chicha_morada.jpg
+
+platos/bebidas/coca-cola-personal.jpg
+  Obra original : File:15-09-26-RalfR-WLC-0098 - Coca-Cola glass bottle (Germany).jpg
+  Autor         : Ralf Roletschek
+  Licencia      : Public domain (https://creativecommons.org/publicdomain/mark/1.0/)
+  Fuente        : https://commons.wikimedia.org/wiki/File:15-09-26-RalfR-WLC-0098_-_Coca-Cola_glass_bottle_(Germany).jpg
+
+platos/bebidas/coca-cola-personal-2.jpg
+  Obra original : File:Coca-Cola glass bottle.jpg
+  Autor         : Oleg Yunakov
+  Licencia      : CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+  Fuente        : https://commons.wikimedia.org/wiki/File:Coca-Cola_glass_bottle.jpg
+
+platos/bebidas/coca-cola-personal-3.jpg
+  Obra original : File:15-09-26-RalfR-WLC-0098 - Coca-Cola glass bottle (Germany).jpg
+  Autor         : Ralf Roletschek
+  Licencia      : Public domain (https://creativecommons.org/publicdomain/mark/1.0/)
+  Fuente        : https://commons.wikimedia.org/wiki/File:15-09-26-RalfR-WLC-0098_-_Coca-Cola_glass_bottle_(Germany).jpg
+
+platos/bebidas/inca-kola-personal.jpg
+  Obra original : File:IncaKolaBottleGlass.jpg
+  Autor         : Markus Leupold-Löwenthal
+  Licencia      : CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/)
+  Fuente        : https://commons.wikimedia.org/wiki/File:IncaKolaBottleGlass.jpg
+
+platos/bebidas/inca-kola-personal-2.jpg
+  Obra original : File:Inca kola in texas.jpg
+  Autor         : DatraxMada
+  Licencia      : CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+  Fuente        : https://commons.wikimedia.org/wiki/File:Inca_kola_in_texas.jpg
+
+platos/bebidas/inca-kola-personal-3.jpg
+  Obra original : File:Inca-kola-zero.jpg
+  Autor         : Piter CC
+  Licencia      : CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+  Fuente        : https://commons.wikimedia.org/wiki/File:Inca-kola-zero.jpg
+
+platos/bebidas/limonada-frozen.jpg
+  Obra original : File:Lemonade - 27682817724.jpg
+  Autor         : HarshLight
+  Licencia      : CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/)
+  Fuente        : https://commons.wikimedia.org/wiki/File:Lemonade_-_27682817724.jpg
+
+platos/bebidas/limonada-frozen-2.jpg
+  Obra original : File:Лимонад.jpg
+  Autor         : Perohanych
+  Licencia      : CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+  Fuente        : https://commons.wikimedia.org/wiki/File:%D0%9B%D0%B8%D0%BC%D0%BE%D0%BD%D0%B0%D0%B4.jpg
+
+platos/bebidas/limonada-frozen-3.jpg
+  Obra original : File:Lemonade 2.jpg
+  Autor         : Shisma
+  Licencia      : CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+  Fuente        : https://commons.wikimedia.org/wiki/File:Lemonade_2.jpg
+
+platos/bebidas/maracuya-frozen.jpg
+  Obra original : File:Siem Reap iced passion fruit juice (5057850765).jpg
+  Autor         : @felixtriller from Cologne, Germany
+  Licencia      : CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/)
+  Fuente        : https://commons.wikimedia.org/wiki/File:Siem_Reap_iced_passion_fruit_juice_(5057850765).jpg
+
+platos/bebidas/maracuya-frozen-2.jpg
+  Obra original : File:Passion Fruit juice.jpg
+  Autor         : Dr. Chinchu C.
+  Licencia      : CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+  Fuente        : https://commons.wikimedia.org/wiki/File:Passion_Fruit_juice.jpg
+
+platos/bebidas/maracuya-frozen-3.jpg
+  Obra original : File:Passion Fruit Juice - പാഷൻ ഫ്രൂട്ട് ജ്യൂസ്.jpg
+  Autor         : Shijan Kaakkara
+  Licencia      : CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+  Fuente        : https://commons.wikimedia.org/wiki/File:Passion_Fruit_Juice_-_%E0%B4%AA%E0%B4%BE%E0%B4%B7%E0%B5%BB_%E0%B4%AB%E0%B5%8D%E0%B4%B0%E0%B5%82%E0%B4%9F%E0%B5%8D%E0%B4%9F%E0%B5%8D_%E0%B4%9C%E0%B5%8D%E0%B4%AF%E0%B5%82%E0%B4%B8%E0%B5%8D.jpg
+
+platos/carnes-y-parrillas/bistec-a-lo-pobre.jpg
+  Obra original : File:Bistec a lo pobre (11246262064).jpg
+  Autor         : César Ignacio Correa Pérez
+  Licencia      : CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0/)
+  Fuente        : https://commons.wikimedia.org/wiki/File:Bistec_a_lo_pobre_(11246262064).jpg
+
+platos/carnes-y-parrillas/bistec-a-lo-pobre-2.jpg
+  Obra original : File:Bisteck a lo pobre 2.JPG
+  Autor         : Dtarazona
+  Licencia      : CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/)
+  Fuente        : https://commons.wikimedia.org/wiki/File:Bisteck_a_lo_pobre_2.JPG
+
+platos/carnes-y-parrillas/bistec-a-lo-pobre-3.jpg
+  Obra original : File:Lomo a lo pobre Oct 29 2011 Santiago Chile.jpg
+  Autor         : Jason Quinn
+  Licencia      : CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/)
+  Fuente        : https://commons.wikimedia.org/wiki/File:Lomo_a_lo_pobre_Oct_29_2011_Santiago_Chile.jpg
+
+platos/carnes-y-parrillas/churrasco-con-papas.jpg
+  Obra original : File:Churrasco de Torreblanca.jpg
+  Autor         : Juan Emilio Prades Bel
+  Licencia      : CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+  Fuente        : https://commons.wikimedia.org/wiki/File:Churrasco_de_Torreblanca.jpg
+
+platos/carnes-y-parrillas/churrasco-con-papas-2.jpg
+  Obra original : File:Churrasco Campeiro.jpg
+  Autor         : Eduardo Gerhardt Martins
+  Licencia      : CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/)
+  Fuente        : https://commons.wikimedia.org/wiki/File:Churrasco_Campeiro.jpg
+
+platos/carnes-y-parrillas/churrasco-con-papas-3.jpg
+  Obra original : File:Churrasco Ecuador (gastronomía Ecuatoriana).jpg
+  Autor         : Kevinmero
+  Licencia      : CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+  Fuente        : https://commons.wikimedia.org/wiki/File:Churrasco_Ecuador_(gastronom%C3%ADa_Ecuatoriana).jpg
+
+platos/carnes-y-parrillas/parrilla-personal.jpg
+  Obra original : File:Parrilla Mixta.JPG
+  Autor         : jonathan de Almeida
+  Licencia      : CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/)
+  Fuente        : https://commons.wikimedia.org/wiki/File:Parrilla_Mixta.JPG
+
+platos/carnes-y-parrillas/parrilla-personal-2.jpg
+  Obra original : File:Parrilla Mixta.JPG
+  Autor         : jonathan de Almeida
+  Licencia      : CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/)
+  Fuente        : https://commons.wikimedia.org/wiki/File:Parrilla_Mixta.JPG
+
+platos/carnes-y-parrillas/parrilla-personal-3.jpg
+  Obra original : File:Parrilla Mixta.JPG
+  Autor         : jonathan de Almeida
+  Licencia      : CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/)
+  Fuente        : https://commons.wikimedia.org/wiki/File:Parrilla_Mixta.JPG
+
+platos/carnes-y-parrillas/pollo-a-la-brasa.jpg
+  Obra original : File:Pollo a la brasa - 29837174642.jpg
+  Autor         : tacowitte
+  Licencia      : CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/)
+  Fuente        : https://commons.wikimedia.org/wiki/File:Pollo_a_la_brasa_-_29837174642.jpg
+
+platos/combos-familiares/combo-familiar-criollo-4-personas.jpg
+  Obra original : File:A LOMO SALTADO A lo pobre with tacu tacu.jpg
+  Autor         : sansei2k
+  Licencia      : CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/)
+  Fuente        : https://commons.wikimedia.org/wiki/File:A_LOMO_SALTADO_A_lo_pobre_with_tacu_tacu.jpg
+
+platos/combos-familiares/combo-familiar-criollo-4-personas-2.jpg
+  Obra original : File:PERU GASTRONOMIA.jpg
+  Autor         : Sonia Macedo
+  Licencia      : CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+  Fuente        : https://commons.wikimedia.org/wiki/File:PERU_GASTRONOMIA.jpg
+
+platos/combos-familiares/combo-familiar-criollo-4-personas-3.jpg
+  Obra original : File:Plat triple - Restaurant Inka (32671).jpg
+  Autor         : Francesc Fort
+  Licencia      : CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+  Fuente        : https://commons.wikimedia.org/wiki/File:Plat_triple_-_Restaurant_Inka_(32671).jpg
+
+platos/combos-familiares/combo-marino-4-personas.jpg
+  Obra original : File:Jalea en Pisco.jpg
+  Autor         : Ray_LAC
+  Licencia      : CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/)
+  Fuente        : https://commons.wikimedia.org/wiki/File:Jalea_en_Pisco.jpg
+
+platos/combos-familiares/combo-marino-4-personas-2.jpg
+  Obra original : File:Nikkei Style Jalea.jpg
+  Autor         : FalcãoTKD
+  Licencia      : CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+  Fuente        : https://commons.wikimedia.org/wiki/File:Nikkei_Style_Jalea.jpg
+
+platos/combos-familiares/combo-marino-4-personas-3.jpg
+  Obra original : File:Jalea en Pisco.jpg
+  Autor         : Ray_LAC
+  Licencia      : CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/)
+  Fuente        : https://commons.wikimedia.org/wiki/File:Jalea_en_Pisco.jpg
+
+platos/combos-familiares/combo-parrillero-4-personas.jpg
+  Obra original : File:Parrillada argentina.jpg
+  Autor         : Eduardo P
+  Licencia      : CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/)
+  Fuente        : https://commons.wikimedia.org/wiki/File:Parrillada_argentina.jpg
+
+platos/combos-familiares/combo-parrillero-4-personas-2.jpg
+  Obra original : File:Parrillada Casera.jpg
+  Autor         : Irvis Osbel
+  Licencia      : CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+  Fuente        : https://commons.wikimedia.org/wiki/File:Parrillada_Casera.jpg
+
+platos/combos-familiares/combo-parrillero-4-personas-3.jpg
+  Obra original : File:Parrillada (3899322039).jpg
+  Autor         : Diego Torres Silvestre from Sao Paulo, Brazil
+  Licencia      : CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/)
+  Fuente        : https://commons.wikimedia.org/wiki/File:Parrillada_(3899322039).jpg
+
+platos/combos-familiares/combo-pollo-y-chaufa-3-personas.jpg
+  Obra original : File:Arroz chaufa especial 12032009.JPG
+  Autor         : Dtarazona
+  Licencia      : Public domain (https://creativecommons.org/publicdomain/mark/1.0/)
+  Fuente        : https://commons.wikimedia.org/wiki/File:Arroz_chaufa_especial_12032009.JPG
+
+platos/combos-familiares/combo-pollo-y-chaufa-3-personas-2.jpg
+  Obra original : File:Arroz chaufa simple.JPG
+  Autor         : Dtarazona
+  Licencia      : Public domain (https://creativecommons.org/publicdomain/mark/1.0/)
+  Fuente        : https://commons.wikimedia.org/wiki/File:Arroz_chaufa_simple.JPG
+
+platos/combos-familiares/combo-pollo-y-chaufa-3-personas-3.jpg
+  Obra original : File:Arroz Chaufa Especial (410312809).jpg
+  Autor         : Luis Tamayo from Dallas, Texas, USA, USA
+  Licencia      : CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0/)
+  Fuente        : https://commons.wikimedia.org/wiki/File:Arroz_Chaufa_Especial_(410312809).jpg
+
+platos/entradas/anticuchos-de-corazon.jpg
+  Obra original : File:Anticuchos - Flickr - rvcolmenares.jpg
+  Autor         : Rosa Virginia Colmenares from Santiago, Chile
+  Licencia      : CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0/)
+  Fuente        : https://commons.wikimedia.org/wiki/File:Anticuchos_-_Flickr_-_rvcolmenares.jpg
+
+platos/entradas/anticuchos-de-corazon-2.jpg
+  Obra original : File:Anticuchos on a skewer, Raices Peruvian Cuisine.jpg
+  Autor         : Ser Amantio di Nicolao
+  Licencia      : CC0 (https://creativecommons.org/publicdomain/zero/1.0/)
+  Fuente        : https://commons.wikimedia.org/wiki/File:Anticuchos_on_a_skewer,_Raices_Peruvian_Cuisine.jpg
+
+platos/entradas/anticuchos-de-corazon-3.jpg
+  Obra original : File:Anticucho del Perú.JPG
+  Autor         : Manuel González Olaechea (autor atribuido en Wikimedia Commons)
+  Licencia      : CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/)
+  Fuente        : https://commons.wikimedia.org/wiki/File:Anticucho_del_Per%C3%BA.JPG
+
+platos/entradas/causa-limena.jpg
+  Obra original : File:Causa limeña 2023.jpg
+  Autor         : GORE Callao
+  Licencia      : Public domain (https://creativecommons.org/publicdomain/mark/1.0/)
+  Fuente        : https://commons.wikimedia.org/wiki/File:Causa_lime%C3%B1a_2023.jpg
+
+platos/entradas/causa-limena-2.jpg
+  Obra original : File:Causa limeña.JPG
+  Autor         : Manuel González Olaechea (autor atribuido en Wikimedia Commons)
+  Licencia      : CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/)
+  Fuente        : https://commons.wikimedia.org/wiki/File:Causa_lime%C3%B1a.JPG
+
+platos/entradas/causa-limena-3.jpg
+  Obra original : File:Causa a la Limeña (48836160237).jpg
+  Autor         : F Delventhal from Outside Washington, D.C., US
+  Licencia      : CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/)
+  Fuente        : https://commons.wikimedia.org/wiki/File:Causa_a_la_Lime%C3%B1a_(48836160237).jpg
+
+platos/entradas/choritos-a-la-chalaca.jpg
+  Obra original : File:Choritos a la chalaca.JPG
+  Autor         : Dtarazona
+  Licencia      : Public domain (https://creativecommons.org/publicdomain/mark/1.0/)
+  Fuente        : https://commons.wikimedia.org/wiki/File:Choritos_a_la_chalaca.JPG
+
+platos/entradas/choritos-a-la-chalaca-2.jpg
+  Obra original : File:Choritos a la chalaca- Mad.JPG
+  Autor         : Tamorlan
+  Licencia      : CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/)
+  Fuente        : https://commons.wikimedia.org/wiki/File:Choritos_a_la_chalaca-_Mad.JPG
+
+platos/entradas/choritos-a-la-chalaca-3.jpg
+  Obra original : File:Cevichealachalaca.JPG
+  Autor         : Ivanv15
+  Licencia      : Public domain (https://creativecommons.org/publicdomain/mark/1.0/)
+  Fuente        : https://commons.wikimedia.org/wiki/File:Cevichealachalaca.JPG
+
+platos/entradas/papa-a-la-huancaina.jpg
+  Obra original : File:Papa a la Huancaína.jpg
+  Autor         : tacowitte from Holland
+  Licencia      : CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/)
+  Fuente        : https://commons.wikimedia.org/wiki/File:Papa_a_la_Huanca%C3%ADna.jpg
+
+platos/entradas/papa-a-la-huancaina-2.jpg
+  Obra original : File:Cuisine Perú Papa a la Huancaína.jpg
+  Autor         : AgainErick
+  Licencia      : CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/)
+  Fuente        : https://commons.wikimedia.org/wiki/File:Cuisine_Per%C3%BA_Papa_a_la_Huanca%C3%ADna.jpg
+
+platos/entradas/papa-a-la-huancaina-3.jpg
+  Obra original : File:Papa a la huancaina.jpg
+  Autor         : Feralbt
+  Licencia      : CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/)
+  Fuente        : https://commons.wikimedia.org/wiki/File:Papa_a_la_huancaina.jpg
+
+platos/entradas/tequenos-8-unidades.jpg
+  Obra original : File:Tequeños fritos.jpg
+  Autor         : Muago
+  Licencia      : CC0 (https://creativecommons.org/publicdomain/zero/1.0/)
+  Fuente        : https://commons.wikimedia.org/wiki/File:Teque%C3%B1os_fritos.jpg
+
+platos/entradas/tequenos-8-unidades-2.jpg
+  Obra original : File:Tequeños Venezolanos.jpg
+  Autor         : Rodolfo pimentel
+  Licencia      : CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+  Fuente        : https://commons.wikimedia.org/wiki/File:Teque%C3%B1os_Venezolanos.jpg
+
+platos/entradas/tequenos-8-unidades-3.jpg
+  Obra original : File:Tequeños vénézuéliens à Arepado (Lyon), avril 2019 (2).jpg
+  Autor         : Benoît Prieur
+  Licencia      : CC0 (https://creativecommons.org/publicdomain/zero/1.0/)
+  Fuente        : https://commons.wikimedia.org/wiki/File:Teque%C3%B1os_v%C3%A9n%C3%A9zu%C3%A9liens_%C3%A0_Arepado_(Lyon),_avril_2019_(2).jpg
+
+platos/pastas/fettuccine-al-pesto.jpg
+  Obra original : File:Fettuccine Pesto.JPG
+  Autor         : Cliff Hutson
+  Licencia      : CC BY 2.5 (https://creativecommons.org/licenses/by/2.5/)
+  Fuente        : https://commons.wikimedia.org/wiki/File:Fettuccine_Pesto.JPG
+
+platos/pastas/fettuccine-al-pesto-2.jpg
+  Obra original : File:Pesto fettucine and a mezze bowl at Hons All-Day Dining, Le Press, Hazratganj, Lucknow (2025-08-03).jpg
+  Autor         : Contrapunctus-1
+  Licencia      : CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+  Fuente        : https://commons.wikimedia.org/wiki/File:Pesto_fettucine_and_a_mezze_bowl_at_Hons_All-Day_Dining,_Le_Press,_Hazratganj,_Lucknow_(2025-08-03).jpg
+
+platos/pastas/fettuccine-al-pesto-3.jpg
+  Obra original : File:Fettuccine Pesto.JPG
+  Autor         : Cliff Hutson
+  Licencia      : CC BY 2.5 (https://creativecommons.org/licenses/by/2.5/)
+  Fuente        : https://commons.wikimedia.org/wiki/File:Fettuccine_Pesto.JPG
+
+platos/pastas/lasana-criolla.jpg
+  Obra original : File:Meaty Lasagna 8of8 (8736299782).jpg
+  Autor         : Breville USA
+  Licencia      : CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/)
+  Fuente        : https://commons.wikimedia.org/wiki/File:Meaty_Lasagna_8of8_(8736299782).jpg
+
+platos/pastas/lasana-criolla-2.jpg
+  Obra original : File:Lasaña, Mazatlán, 16 de mayo de 2023 10.jpg
+  Autor         : El Nuevo Doge
+  Licencia      : CC0 (https://creativecommons.org/publicdomain/zero/1.0/)
+  Fuente        : https://commons.wikimedia.org/wiki/File:Lasa%C3%B1a,_Mazatl%C3%A1n,_16_de_mayo_de_2023_10.jpg
+
+platos/pastas/lasana-criolla-3.jpg
+  Obra original : File:Lasaña, Mazatlán, 16 de mayo de 2023 03.jpg
+  Autor         : El Nuevo Doge
+  Licencia      : CC0 (https://creativecommons.org/publicdomain/zero/1.0/)
+  Fuente        : https://commons.wikimedia.org/wiki/File:Lasa%C3%B1a,_Mazatl%C3%A1n,_16_de_mayo_de_2023_03.jpg
+
+platos/pastas/tallarines-a-la-huancaina-con-bistec.jpg
+  Obra original : File:Lomo de atun con tallarines a la huancaina.jpeg
+  Autor         : User:Dtarazona
+  Licencia      : CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/)
+  Fuente        : https://commons.wikimedia.org/wiki/File:Lomo_de_atun_con_tallarines_a_la_huancaina.jpeg
+
+platos/pastas/tallarines-rojos-con-pollo.jpg
+  Obra original : File:Tallarines rojos con pollo.jpg
+  Autor         : Jorge Castro Ruso
+  Licencia      : CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0/)
+  Fuente        : https://commons.wikimedia.org/wiki/File:Tallarines_rojos_con_pollo.jpg
+
+platos/pastas/tallarines-rojos-con-pollo-2.jpg
+  Obra original : File:Tallarines caseros con salsa de carne, tomates y morrones rojos.jpg
+  Autor         : Horacio Cambeiro
+  Licencia      : CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+  Fuente        : https://commons.wikimedia.org/wiki/File:Tallarines_caseros_con_salsa_de_carne,_tomates_y_morrones_rojos.jpg
+
+platos/pastas/tallarines-rojos-con-pollo-3.jpg
+  Obra original : File:Tallarines argentinos con salsa boloñesa y queso rallado sobre mantel rojo.jpg
+  Autor         : Horacio Cambeiro
+  Licencia      : CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/)
+  Fuente        : https://commons.wikimedia.org/wiki/File:Tallarines_argentinos_con_salsa_bolo%C3%B1esa_y_queso_rallado_sobre_mantel_rojo.jpg
+
+platos/pastas/tallarin-saltado-de-pollo.jpg
+  Obra original : File:Tallarin Saltado Peru.jpg
+  Autor         : AgainErick
+  Licencia      : CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/)
+  Fuente        : https://commons.wikimedia.org/wiki/File:Tallarin_Saltado_Peru.jpg
+
+platos/pastas/tallarin-saltado-de-pollo-2.jpg
+  Obra original : File:Tallarin saltado con pollo en trozos 28042010.JPG
+  Autor         : Dtarazona
+  Licencia      : CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+  Fuente        : https://commons.wikimedia.org/wiki/File:Tallarin_saltado_con_pollo_en_trozos_28042010.JPG
+
+platos/pastas/tallarin-saltado-de-pollo-3.jpg
+  Obra original : File:Combinado 12032009.JPG
+  Autor         : Dtarazona
+  Licencia      : Public domain (https://creativecommons.org/publicdomain/mark/1.0/)
+  Fuente        : https://commons.wikimedia.org/wiki/File:Combinado_12032009.JPG
+
+platos/pescados-y-mariscos/arroz-con-mariscos.jpg
+  Obra original : File:Arroz con mariscos 002.jpg
+  Autor         : Wilfredo Rodríguez (Wilfredor)
+  Licencia      : CC0 (https://creativecommons.org/publicdomain/zero/1.0/)
+  Fuente        : https://commons.wikimedia.org/wiki/File:Arroz_con_mariscos_002.jpg
+
+platos/pescados-y-mariscos/arroz-con-mariscos-2.jpg
+  Obra original : File:Arroz con mariscos 220515.jpg
+  Autor         : Cmasi
+  Licencia      : CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+  Fuente        : https://commons.wikimedia.org/wiki/File:Arroz_con_mariscos_220515.jpg
+
+platos/pescados-y-mariscos/arroz-con-mariscos-3.jpg
+  Obra original : File:Arroz con Mariscos at Limon in Burlingame.jpg
+  Autor         : Neeta Lind
+  Licencia      : CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/)
+  Fuente        : https://commons.wikimedia.org/wiki/File:Arroz_con_Mariscos_at_Limon_in_Burlingame.jpg
+
+platos/pescados-y-mariscos/ceviche-clasico.jpg
+  Obra original : File:Ceviche del Perú.jpg
+  Autor         : Manuel González Olaechea (autor atribuido en Wikimedia Commons)
+  Licencia      : CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/)
+  Fuente        : https://commons.wikimedia.org/wiki/File:Ceviche_del_Per%C3%BA.jpg
+
+platos/pescados-y-mariscos/ceviche-clasico-2.jpg
+  Obra original : File:Ceviche de pescado (La Punta, Callao).jpg
+  Autor         : Jorge G. Mori
+  Licencia      : Public domain (https://creativecommons.org/publicdomain/mark/1.0/)
+  Fuente        : https://commons.wikimedia.org/wiki/File:Ceviche_de_pescado_(La_Punta,_Callao).jpg
+
+platos/pescados-y-mariscos/ceviche-clasico-3.jpg
+  Obra original : File:Ceviche ecuador.JPG
+  Autor         : Rinaldo Wurglitsch
+  Licencia      : CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/)
+  Fuente        : https://commons.wikimedia.org/wiki/File:Ceviche_ecuador.JPG
+
+platos/pescados-y-mariscos/jalea-mixta.jpg
+  Obra original : File:Jalea mixta 14092010.JPG
+  Autor         : Dtarazona
+  Licencia      : CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+  Fuente        : https://commons.wikimedia.org/wiki/File:Jalea_mixta_14092010.JPG
+
+platos/pescados-y-mariscos/jalea-mixta-2.jpg
+  Obra original : File:Jalea mixta 25042010.JPG
+  Autor         : Dtarazona
+  Licencia      : CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+  Fuente        : https://commons.wikimedia.org/wiki/File:Jalea_mixta_25042010.JPG
+
+platos/pescados-y-mariscos/jalea-mixta-3.jpg
+  Obra original : File:Jalea mixta.JPG
+  Autor         : Dtarazona
+  Licencia      : Public domain (https://creativecommons.org/publicdomain/mark/1.0/)
+  Fuente        : https://commons.wikimedia.org/wiki/File:Jalea_mixta.JPG
+
+platos/pescados-y-mariscos/sudado-de-pescado.jpg
+  Obra original : File:Sudado de pescado.jpg
+  Autor         : tacowitte from Holland
+  Licencia      : CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/)
+  Fuente        : https://commons.wikimedia.org/wiki/File:Sudado_de_pescado.jpg
+
+platos/pescados-y-mariscos/tiradito-al-aji-amarillo.jpg
+  Obra original : File:Tiradito.jpg
+  Autor         : Manuel González Olaechea
+  Licencia      : CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/)
+  Fuente        : https://commons.wikimedia.org/wiki/File:Tiradito.jpg
+
+platos/pescados-y-mariscos/tiradito-al-aji-amarillo-2.jpg
+  Obra original : File:Dos tiraditos.jpg
+  Autor         : franzconde
+  Licencia      : CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/)
+  Fuente        : https://commons.wikimedia.org/wiki/File:Dos_tiraditos.jpg
+
+platos/pescados-y-mariscos/tiradito-al-aji-amarillo-3.jpg
+  Obra original : File:Urubamba tiradito de pescado.jpg
+  Autor         : Krista
+  Licencia      : CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/)
+  Fuente        : https://commons.wikimedia.org/wiki/File:Urubamba_tiradito_de_pescado.jpg
+
+platos/platos-criollos/aji-de-gallina.jpg
+  Obra original : File:Ají de gallina.jpg
+  Autor         : Feralbt
+  Licencia      : CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/)
+  Fuente        : https://commons.wikimedia.org/wiki/File:Aj%C3%AD_de_gallina.jpg
+
+platos/platos-criollos/aji-de-gallina-2.jpg
+  Obra original : File:Ají de gallina - Tradicional.jpg
+  Autor         : Feralbt
+  Licencia      : CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/)
+  Fuente        : https://commons.wikimedia.org/wiki/File:Aj%C3%AD_de_gallina_-_Tradicional.jpg
+
+platos/platos-criollos/aji-de-gallina-3.jpg
+  Obra original : File:Ají de gallina (gourmet).JPG
+  Autor         : Dtarazona
+  Licencia      : Public domain (https://creativecommons.org/publicdomain/mark/1.0/)
+  Fuente        : https://commons.wikimedia.org/wiki/File:Aj%C3%AD_de_gallina_(gourmet).JPG
+
+platos/platos-criollos/arroz-tapado.jpg
+  Obra original : File:Arroz tapado.jpg
+  Autor         : MiguelAlanCS
+  Licencia      : CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+  Fuente        : https://commons.wikimedia.org/wiki/File:Arroz_tapado.jpg
+
+platos/platos-criollos/lomo-saltado.jpg
+  Obra original : File:Lomo saltado El Fogon Huaraz 19122009.JPG
+  Autor         : Dtarazona
+  Licencia      : CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+  Fuente        : https://commons.wikimedia.org/wiki/File:Lomo_saltado_El_Fogon_Huaraz_19122009.JPG
+
+platos/platos-criollos/lomo-saltado-2.jpg
+  Obra original : File:Lomo Salteado.jpg
+  Autor         : PapiPijuan
+  Licencia      : CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+  Fuente        : https://commons.wikimedia.org/wiki/File:Lomo_Salteado.jpg
+
+platos/platos-criollos/lomo-saltado-3.jpg
+  Obra original : File:Lomo Saltado.JPG
+  Autor         : HugoMon
+  Licencia      : CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/)
+  Fuente        : https://commons.wikimedia.org/wiki/File:Lomo_Saltado.JPG
+
+platos/platos-criollos/rocoto-relleno-arequipeno.jpg
+  Obra original : File:Rocoto relleno.jpg
+  Autor         : Idan Robbins
+  Licencia      : CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+  Fuente        : https://commons.wikimedia.org/wiki/File:Rocoto_relleno.jpg
+
+platos/platos-criollos/seco-de-res-con-frejoles.jpg
+  Obra original : File:Secodecarnefrejoles.jpg
+  Autor         : MiguelAlanCS
+  Licencia      : CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+  Fuente        : https://commons.wikimedia.org/wiki/File:Secodecarnefrejoles.jpg
+
+platos/platos-criollos/seco-de-res-con-frejoles-2.jpg
+  Obra original : File:Seco de carne peru.jpg
+  Autor         : MiguelAlanCS
+  Licencia      : CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+  Fuente        : https://commons.wikimedia.org/wiki/File:Seco_de_carne_peru.jpg
+
+platos/platos-criollos/seco-de-res-con-frejoles-3.jpg
+  Obra original : File:Seco cusco.jpg
+  Autor         : pratiproy
+  Licencia      : CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/)
+  Fuente        : https://commons.wikimedia.org/wiki/File:Seco_cusco.jpg
+
+platos/platos-criollos/tacu-tacu-con-lomo.jpg
+  Obra original : File:A LOMO SALTADO A lo pobre with tacu tacu.jpg
+  Autor         : sansei2k
+  Licencia      : CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/)
+  Fuente        : https://commons.wikimedia.org/wiki/File:A_LOMO_SALTADO_A_lo_pobre_with_tacu_tacu.jpg
+
+platos/platos-criollos/tacu-tacu-con-lomo-2.jpg
+  Obra original : File:Tacu Tacu.jpg
+  Autor         : Suedehead from Buenos Aires, Argentina
+  Licencia      : CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0/)
+  Fuente        : https://commons.wikimedia.org/wiki/File:Tacu_Tacu.jpg
+
+platos/platos-criollos/tacu-tacu-con-lomo-3.jpg
+  Obra original : File:Tacu tacu Punto Azul.jpg
+  Autor         : LWYang from USA
+  Licencia      : CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/)
+  Fuente        : https://commons.wikimedia.org/wiki/File:Tacu_tacu_Punto_Azul.jpg
+
+platos/postres/arroz-con-leche.jpg
+  Obra original : File:Arroz con leche estilo peruano.jpg
+  Autor         : Francesc Fort
+  Licencia      : CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+  Fuente        : https://commons.wikimedia.org/wiki/File:Arroz_con_leche_estilo_peruano.jpg
+
+platos/postres/arroz-con-leche-2.jpg
+  Obra original : File:Arroz con leche espolvoreado con canela molida.jpg
+  Autor         : Juan Emilio Prades Bel
+  Licencia      : CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+  Fuente        : https://commons.wikimedia.org/wiki/File:Arroz_con_leche_espolvoreado_con_canela_molida.jpg
+
+platos/postres/arroz-con-leche-3.jpg
+  Obra original : File:Arroz zambito y Arroz con leche 13062010.jpg
+  Autor         : Dtarazona
+  Licencia      : CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/)
+  Fuente        : https://commons.wikimedia.org/wiki/File:Arroz_zambito_y_Arroz_con_leche_13062010.jpg
+
+platos/postres/mazamorra-morada.jpg
+  Obra original : File:Mazamorra morada.JPG
+  Autor         : Dtarazona
+  Licencia      : Public domain (https://creativecommons.org/publicdomain/mark/1.0/)
+  Fuente        : https://commons.wikimedia.org/wiki/File:Mazamorra_morada.JPG
+
+platos/postres/mazamorra-morada-2.jpg
+  Obra original : File:Lima (Perú) - Restaurante El Embrujo - Mazamorra morada.jpg
+  Autor         : Mover el Bigote
+  Licencia      : CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/)
+  Fuente        : https://commons.wikimedia.org/wiki/File:Lima_(Per%C3%BA)_-_Restaurante_El_Embrujo_-_Mazamorra_morada.jpg
+
+platos/postres/mazamorra-morada-3.jpg
+  Obra original : File:Mazamorritas moradas.jpg
+  Autor         : tacowitte from Holland
+  Licencia      : CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/)
+  Fuente        : https://commons.wikimedia.org/wiki/File:Mazamorritas_moradas.jpg
+
+platos/postres/picarones.jpg
+  Obra original : File:Picarones Ayacucho 2026.jpg
+  Autor         : Yhhue91
+  Licencia      : CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+  Fuente        : https://commons.wikimedia.org/wiki/File:Picarones_Ayacucho_2026.jpg
+
+platos/postres/picarones-2.jpg
+  Obra original : File:Picarones recién hechos.jpg
+  Autor         : Ricardo Diaz
+  Licencia      : CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/)
+  Fuente        : https://commons.wikimedia.org/wiki/File:Picarones_reci%C3%A9n_hechos.jpg
+
+platos/postres/picarones-3.jpg
+  Obra original : File:Que ricos picarones!.jpg
+  Autor         : G M
+  Licencia      : CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/)
+  Fuente        : https://commons.wikimedia.org/wiki/File:Que_ricos_picarones!.jpg
+
+platos/postres/suspiro-a-la-limena.jpg
+  Obra original : File:3310 suspiro.jpg
+  Autor         : Martin Lang
+  Licencia      : CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/)
+  Fuente        : https://commons.wikimedia.org/wiki/File:3310_suspiro.jpg
+
+platos/postres/suspiro-a-la-limena-2.jpg
+  Obra original : File:Suspiro limeño.jpg
+  Autor         : Luisfranciscopm
+  Licencia      : CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+  Fuente        : https://commons.wikimedia.org/wiki/File:Suspiro_lime%C3%B1o.jpg
+
+platos/postres/suspiro-a-la-limena-3.jpg
+  Obra original : File:Suspiro de limeña.JPG
+  Autor         : Manuel González Olaechea (autor atribuido en Wikimedia Commons)
+  Licencia      : CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/)
+  Fuente        : https://commons.wikimedia.org/wiki/File:Suspiro_de_lime%C3%B1a.JPG
+
+platos/postres/torta-tres-leches.jpg
+  Obra original : File:Tres leches cake.jpg
+  Autor         : Stu Spivack (Flickr: stu_spivack)
+  Licencia      : CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0/)
+  Fuente        : https://commons.wikimedia.org/wiki/File:Tres_leches_cake.jpg
+
+platos/postres/torta-tres-leches-2.jpg
+  Obra original : File:Tres Leches.jpg
+  Autor         : User:AndonicO
+  Licencia      : CC BY 2.5 (https://creativecommons.org/licenses/by/2.5/)
+  Fuente        : https://commons.wikimedia.org/wiki/File:Tres_Leches.jpg
+
+platos/postres/torta-tres-leches-3.jpg
+  Obra original : File:Tres leches Peru.jpg
+  Autor         : MiguelAlanCS
+  Licencia      : CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+  Fuente        : https://commons.wikimedia.org/wiki/File:Tres_leches_Peru.jpg
+
+platos/sopas/caldo-de-gallina.jpg
+  Obra original : File:Caldo de gallina.jpg
+  Autor         : E4024
+  Licencia      : CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+  Fuente        : https://commons.wikimedia.org/wiki/File:Caldo_de_gallina.jpg
+
+platos/sopas/caldo-de-gallina-2.jpg
+  Obra original : File:Caldo de gallina 06092009.jpg
+  Autor         : Gonza Rizzo
+  Licencia      : CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0/)
+  Fuente        : https://commons.wikimedia.org/wiki/File:Caldo_de_gallina_06092009.jpg
+
+platos/sopas/caldo-de-gallina-3.jpg
+  Obra original : File:Caldo de Gallina.jpg
+  Autor         : Photo.MarioVG
+  Licencia      : CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+  Fuente        : https://commons.wikimedia.org/wiki/File:Caldo_de_Gallina.jpg
+
+platos/sopas/chupe-de-camarones.jpg
+  Obra original : File:Chupe de camarones 20100512.JPG
+  Autor         : Dtarazona
+  Licencia      : CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+  Fuente        : https://commons.wikimedia.org/wiki/File:Chupe_de_camarones_20100512.JPG
+
+platos/sopas/chupe-de-camarones-2.jpg
+  Obra original : File:Chupe de Camarones.jpg
+  Autor         : Greg Ma
+  Licencia      : CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/)
+  Fuente        : https://commons.wikimedia.org/wiki/File:Chupe_de_Camarones.jpg
+
+platos/sopas/chupe-de-camarones-3.jpg
+  Obra original : File:Chupe de Camarones arequipeño.jpg
+  Autor         : MenaPanda18
+  Licencia      : CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+  Fuente        : https://commons.wikimedia.org/wiki/File:Chupe_de_Camarones_arequipe%C3%B1o.jpg
+
+platos/sopas/parihuela.jpg
+  Obra original : File:Parihuela.jpg
+  Autor         : merri from San Francisco, CA, USA
+  Licencia      : CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0/)
+  Fuente        : https://commons.wikimedia.org/wiki/File:Parihuela.jpg
+
+platos/sopas/parihuela-2.jpg
+  Obra original : File:Parihuela 2.jpg
+  Autor         : Mighty June from Los Angeles, CA, USA
+  Licencia      : CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/)
+  Fuente        : https://commons.wikimedia.org/wiki/File:Parihuela_2.jpg
+
+platos/sopas/parihuela-3.jpg
+  Obra original : File:Parihuela (seafood soup) at Bravo Peruvian kitchen in Coral Springs, FL.jpg
+  Autor         : julie corsi
+  Licencia      : CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/)
+  Fuente        : https://commons.wikimedia.org/wiki/File:Parihuela_(seafood_soup)_at_Bravo_Peruvian_kitchen_in_Coral_Springs,_FL.jpg
+
+platos/sopas/sopa-criolla.jpg
+  Obra original : File:Sopa de gallina criolla.jpg
+  Autor         : Chilakita1984
+  Licencia      : CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+  Fuente        : https://commons.wikimedia.org/wiki/File:Sopa_de_gallina_criolla.jpg
+
+platos/sopas/sopa-criolla-2.jpg
+  Obra original : File:Sopa de gallina criolla.jpg
+  Autor         : Chilakita1984
+  Licencia      : CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+  Fuente        : https://commons.wikimedia.org/wiki/File:Sopa_de_gallina_criolla.jpg
+
+platos/sopas/sopa-criolla-3.jpg
+  Obra original : File:Sopa de gallina criolla.jpg
+  Autor         : Chilakita1984
+  Licencia      : CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+  Fuente        : https://commons.wikimedia.org/wiki/File:Sopa_de_gallina_criolla.jpg
+
+
+### Categorias (9)
+
+categorias/bebidas.jpg
+  Obra original : File:Chicha Morada 2017.jpg
+  Autor         : young shanahan from Bogotá, Colombia
+  Licencia      : CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/)
+  Fuente        : https://commons.wikimedia.org/wiki/File:Chicha_Morada_2017.jpg
+
+categorias/carnes-y-parrillas.jpg
+  Obra original : File:Pollo a la brasa - 29837174642.jpg
+  Autor         : tacowitte
+  Licencia      : CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/)
+  Fuente        : https://commons.wikimedia.org/wiki/File:Pollo_a_la_brasa_-_29837174642.jpg
+
+categorias/combos-familiares.jpg
+  Obra original : File:A LOMO SALTADO A lo pobre with tacu tacu.jpg
+  Autor         : sansei2k
+  Licencia      : CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/)
+  Fuente        : https://commons.wikimedia.org/wiki/File:A_LOMO_SALTADO_A_lo_pobre_with_tacu_tacu.jpg
+
+categorias/entradas.jpg
+  Obra original : File:Causa limeña 2023.jpg
+  Autor         : GORE Callao
+  Licencia      : Public domain (https://creativecommons.org/publicdomain/mark/1.0/)
+  Fuente        : https://commons.wikimedia.org/wiki/File:Causa_lime%C3%B1a_2023.jpg
+
+categorias/pastas.jpg
+  Obra original : File:Tallarines rojos con pollo.jpg
+  Autor         : Jorge Castro Ruso
+  Licencia      : CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0/)
+  Fuente        : https://commons.wikimedia.org/wiki/File:Tallarines_rojos_con_pollo.jpg
+
+categorias/pescados-y-mariscos.jpg
+  Obra original : File:Ceviche del Perú.jpg
+  Autor         : Manuel González Olaechea (autor atribuido en Wikimedia Commons)
+  Licencia      : CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/)
+  Fuente        : https://commons.wikimedia.org/wiki/File:Ceviche_del_Per%C3%BA.jpg
+
+categorias/platos-criollos.jpg
+  Obra original : File:Lomo saltado El Fogon Huaraz 19122009.JPG
+  Autor         : Dtarazona
+  Licencia      : CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+  Fuente        : https://commons.wikimedia.org/wiki/File:Lomo_saltado_El_Fogon_Huaraz_19122009.JPG
+
+categorias/postres.jpg
+  Obra original : File:3310 suspiro.jpg
+  Autor         : Martin Lang
+  Licencia      : CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/)
+  Fuente        : https://commons.wikimedia.org/wiki/File:3310_suspiro.jpg
+
+categorias/sopas.jpg
+  Obra original : File:Chupe de camarones 20100512.JPG
+  Autor         : Dtarazona
+  Licencia      : CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+  Fuente        : https://commons.wikimedia.org/wiki/File:Chupe_de_camarones_20100512.JPG
+
+
+### Banners (3)
+
+banner/banner-1.jpg
+  Obra original : File:Lomo saltado El Fogon Huaraz 19122009.JPG
+  Autor         : Dtarazona
+  Licencia      : CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+  Fuente        : https://commons.wikimedia.org/wiki/File:Lomo_saltado_El_Fogon_Huaraz_19122009.JPG
+
+banner/banner-2.jpg
+  Obra original : File:Ceviche del Perú.jpg
+  Autor         : Manuel González Olaechea (autor atribuido en Wikimedia Commons)
+  Licencia      : CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/)
+  Fuente        : https://commons.wikimedia.org/wiki/File:Ceviche_del_Per%C3%BA.jpg
+
+banner/banner-3.jpg
+  Obra original : File:Parrillada argentina.jpg
+  Autor         : Eduardo P
+  Licencia      : CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/)
+  Fuente        : https://commons.wikimedia.org/wiki/File:Parrillada_argentina.jpg
+
+
+### Promociones (3)
+
+promociones/bienvenida.jpg
+  Obra original : File:Causa limeña 2023.jpg
+  Autor         : GORE Callao
+  Licencia      : Public domain (https://creativecommons.org/publicdomain/mark/1.0/)
+  Fuente        : https://commons.wikimedia.org/wiki/File:Causa_lime%C3%B1a_2023.jpg
+
+promociones/familia.jpg
+  Obra original : File:Parrillada (3899322039).jpg
+  Autor         : Diego Torres Silvestre from Sao Paulo, Brazil
+  Licencia      : CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/)
+  Fuente        : https://commons.wikimedia.org/wiki/File:Parrillada_(3899322039).jpg
+
+promociones/verano.jpg
+  Obra original : File:Siem Reap iced passion fruit juice (5057850765).jpg
+  Autor         : @felixtriller from Cologne, Germany
+  Licencia      : CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/)
+  Fuente        : https://commons.wikimedia.org/wiki/File:Siem_Reap_iced_passion_fruit_juice_(5057850765).jpg
+
+
+Resumen de licencias
+--------------------
+ 39  CC BY-SA 4.0  https://creativecommons.org/licenses/by-sa/4.0/
+ 36  CC BY 2.0  https://creativecommons.org/licenses/by/2.0/
+ 20  CC BY-SA 3.0  https://creativecommons.org/licenses/by-sa/3.0/
+ 14  Public domain  https://creativecommons.org/publicdomain/mark/1.0/
+ 10  CC BY-SA 2.0  https://creativecommons.org/licenses/by-sa/2.0/
+  7  CC BY 3.0  https://creativecommons.org/licenses/by/3.0/
+  7  CC0  https://creativecommons.org/publicdomain/zero/1.0/
+  4  CC BY 4.0  https://creativecommons.org/licenses/by/4.0/
+  3  CC BY 2.5  https://creativecommons.org/licenses/by/2.5/
+
+Notas
+- Las imagenes de marca (Inca Kola, Coca-Cola, CusqueÃ±a, agua mineral) son fotografias
+  de producto tomadas de Wikimedia Commons; las marcas pertenecen a sus respectivos dueÃ±os.
+- Las imagenes de galeria (-2, -3) son fotos distintas del mismo plato o recortes de la
+  foto principal, segun se indica en la ficha de cada archivo original.
+- El archivo de creditos debe conservarse junto con las imagenes si se reutilizan.

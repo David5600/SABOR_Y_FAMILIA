@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="ctx" content="${ctx}">
+<meta name="csrf" content="<c:out value='${csrf}'/>">
+<title><c:out value="${titulo}"/> · Panel de trabajador</title>
+<link rel="icon" type="image/svg+xml" href="${ctx}/img/favicon.svg">
+<link rel="stylesheet" href="${ctx}/css/vendor/bootstrap.min.css">
+<link rel="stylesheet" href="${ctx}/css/vendor/bootstrap-icons.min.css">
+<link rel="stylesheet" href="${ctx}/css/estilos.css">
+</head>
+<body class="panel-trabajador">
+<a class="saltar-contenido" href="#contenido">Saltar al contenido</a>
+<header class="barra-panel">
+	<div class="container d-flex align-items-center justify-content-between gap-3 flex-wrap">
+		<a class="marca" href="${ctx}/trabajador/pedidos"><img src="${ctx}/img/logo.svg" alt="" width="36" height="36"><span><c:out value="${cfg.nombre_restaurante}"/> <small class="fw-normal opacity-75 d-none d-sm-inline">· Panel de trabajador</small></span></a>
+		<div class="d-flex align-items-center gap-3">
+			<span class="d-none d-md-inline small"><i class="bi bi-person-circle me-1"></i><c:out value="${yo.nombreCompleto}"/></span>
+			<a class="btn btn-sm btn-outline-light" href="${ctx}/cuenta/perfil"><i class="bi bi-person-gear"></i><span class="d-none d-sm-inline ms-1">Mis datos</span></a>
+			<form action="${ctx}/logout" method="post" class="m-0"><%@ include file="/WEB-INF/fragmentos/csrf.jspf" %><button class="btn btn-sm btn-ambar" type="submit"><i class="bi bi-box-arrow-right"></i><span class="d-none d-sm-inline ms-1">Salir</span></button></form>
+		</div>
+	</div>
+</header>
+<%@ include file="/WEB-INF/fragmentos/mensajes.jspf" %>
+<main id="contenido" class="container py-4">

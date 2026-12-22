@@ -1,0 +1,58 @@
+</main>
+<footer class="pie-sitio">
+	<div class="container">
+		<div class="row g-4">
+			<div class="col-lg-4">
+				<div class="d-flex align-items-center gap-2 mb-3"><img src="${ctx}/img/logo.svg" alt="" width="46" height="46"><h4 class="m-0"><c:out value="${cfg.nombre_restaurante}"/></h4></div>
+				<p><c:out value="${cfg.eslogan}"/>. Cocinamos como en casa, con ingredientes frescos y mucho cariño.</p>
+			</div>
+			<div class="col-6 col-lg-2">
+				<h5 class="h6 mb-3">Explora</h5>
+				<ul>
+					<li><a href="${ctx}/inicio">Inicio</a></li>
+					<li><a href="${ctx}/nosotros">Nosotros</a></li>
+					<li><a href="${ctx}/menu">Menú</a></li>
+					<li><a href="${ctx}/promociones">Promociones</a></li>
+					<li><a href="${ctx}/contacto">Contacto</a></li>
+				</ul>
+			</div>
+			<div class="col-6 col-lg-2">
+				<h5 class="h6 mb-3">Tu cuenta</h5>
+				<ul>
+					<c:choose>
+						<c:when test="${not empty yo}">
+							<li><a href="${ctx}/cuenta/perfil">Mis datos</a></li>
+							<c:if test="${yo.cliente}"><li><a href="${ctx}/cliente/pedidos">Mis pedidos</a></li></c:if>
+						</c:when>
+						<c:otherwise>
+							<li><a href="${ctx}/login">Iniciar sesión</a></li>
+							<li><a href="${ctx}/registro">Crear cuenta</a></li>
+							<li><a href="${ctx}/recuperar">Olvidé mi contraseña</a></li>
+						</c:otherwise>
+					</c:choose>
+					<li><a href="${ctx}/carrito">Mi carrito</a></li>
+				</ul>
+			</div>
+			<div class="col-lg-4">
+				<h5 class="h6 mb-3">Visítanos</h5>
+				<ul>
+					<li><i class="bi bi-geo-alt-fill"></i><c:out value="${cfg.direccion}"/></li>
+					<li><i class="bi bi-telephone-fill"></i><c:out value="${cfg.telefono}"/></li>
+					<li><i class="bi bi-whatsapp"></i>WhatsApp <c:out value="${cfg.whatsapp}"/></li>
+					<li><i class="bi bi-envelope-fill"></i><c:out value="${cfg.correo}"/></li>
+					<li><i class="bi bi-clock-fill"></i><c:out value="${cfg.horario_texto}"/></li>
+				</ul>
+			</div>
+		</div>
+		<div class="linea d-flex justify-content-between flex-wrap gap-2">
+			<span>© <c:out value="${cfg.nombre_restaurante}"/>. Todos los derechos reservados.</span>
+			<span>Los pagos de esta web son una simulación académica: no se realiza ningún cobro real.</span>
+		</div>
+	</div>
+</footer>
+<button type="button" class="boton-subir" aria-label="Volver arriba"><i class="bi bi-arrow-up"></i></button>
+<script defer src="${ctx}/js/vendor/bootstrap.bundle.min.js"></script>
+<script defer src="${ctx}/js/app.js"></script>
+<c:forEach var="s" items="${fn:split(scriptsPagina, ',')}"><script defer src="${ctx}/js/${s}"></script></c:forEach>
+</body>
+</html>

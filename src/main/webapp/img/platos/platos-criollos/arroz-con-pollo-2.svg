@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Arroz con pollo (imagen provisional)">
+<defs><linearGradient id="g" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e2674f"/><stop offset="1" stop-color="#c0392b"/></linearGradient></defs>
+<rect width="800" height="600" fill="url(#g)"/>
+<circle cx="90" cy="520" r="170" fill="#000" opacity="0.07"/><circle cx="640" cy="130" r="70" fill="#fff" opacity="0.10"/>
+<g transform="translate(400 215)">
+<circle r="120" fill="#fff" opacity="0.95"/><circle r="92" fill="none" stroke="#e2674f" stroke-width="5" opacity="0.5"/>
+<circle r="58" fill="#e2674f" opacity="0.18"/>
+<path d="M-26 -16 q26 -22 52 0 q-8 38 -26 40 q-18 -2 -26 -40z" fill="#c0392b" opacity="0.85"/>
+</g>
+<g transform="translate(180 215)" stroke="#fff" stroke-width="7" stroke-linecap="round" opacity="0.9"><path d="M-14 -70v50M0 -70v50M14 -70v50M-14 -20q14 14 28 0M0 -20v95" fill="none"/></g>
+<g transform="translate(620 215)" stroke="#fff" stroke-width="7" stroke-linecap="round" opacity="0.9"><path d="M0 -70q22 20 12 62h-12M0 -8v83" fill="none"/></g>
+<text x="400" y="470" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="38" font-weight="bold" fill="#fff"><tspan x="400" dy="0">Arroz con pollo</tspan></text>
+<text x="400" y="568" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#fff" opacity="0.8" letter-spacing="2">PLATOS CRIOLLOS · FOTO REFERENCIAL · VISTA 2</text>
+</svg>

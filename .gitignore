@@ -1,0 +1,58 @@
+# =====================================================================
+#  SABOR & FAMILIA - .gitignore
+#  Proyecto Java 21 / JSP / Servlets / MySQL 8 (Eclipse Dynamic Web Project)
+# =====================================================================
+
+# --- Compilados y artefactos de build ---
+build/
+bin/
+out/
+target/
+*.class
+*.war
+*.ear
+*.log
+hs_err_pid*
+replay_pid*
+
+# --- Eclipse / IDE ---
+.metadata/
+Servers/
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+*.launch
+*.swp
+*~
+
+# --- Dependencias locales (los JAR de WEB-INF/lib SI se versionan) ---
+node_modules/
+
+# --- Entorno, credenciales y certificados ---
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.cer
+*.crt
+*.der
+*.ppk
+secrets/
+*.secret
+
+# --- Archivos subidos por usuarios / datos locales ---
+uploads/
+SABOR_FAMILIA_uploads/
+src/main/webapp/uploads/
+
+# --- Sistema operativo ---
+.DS_Store
+Thumbs.db
+Desktop.ini

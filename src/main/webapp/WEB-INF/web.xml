@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xmlns="http://xmlns.jcp.org/xml/ns/javaee"
+	xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/javaee http://xmlns.jcp.org/xml/ns/javaee/web-app_4_0.xsd"
+	id="WebApp_ID" version="4.0">
+
+	<display-name>SABOR_Y_FAMILIA</display-name>
+
+	<!-- Filtros: el ORDEN importa. 1) codificacion y cabeceras, 2) proteccion CSRF, 3) control de acceso por rol -->
+	<filter><filter-name>EncodingFiltro</filter-name><filter-class>filtro.EncodingFiltro</filter-class></filter>
+	<filter><filter-name>CsrfFiltro</filter-name><filter-class>filtro.CsrfFiltro</filter-class></filter>
+	<filter><filter-name>AccesoFiltro</filter-name><filter-class>filtro.AccesoFiltro</filter-class></filter>
+	<filter-mapping><filter-name>EncodingFiltro</filter-name><url-pattern>/*</url-pattern></filter-mapping>
+	<filter-mapping><filter-name>CsrfFiltro</filter-name><url-pattern>/*</url-pattern></filter-mapping>
+	<filter-mapping><filter-name>AccesoFiltro</filter-name><url-pattern>/admin/*</url-pattern></filter-mapping>
+	<filter-mapping><filter-name>AccesoFiltro</filter-name><url-pattern>/trabajador/*</url-pattern></filter-mapping>
+	<filter-mapping><filter-name>AccesoFiltro</filter-name><url-pattern>/cliente/*</url-pattern></filter-mapping>
+	<filter-mapping><filter-name>AccesoFiltro</filter-name><url-pattern>/cuenta/*</url-pattern></filter-mapping>
+
+	<welcome-file-list>
+		<welcome-file>index.jsp</welcome-file>
+	</welcome-file-list>
+
+	<!-- Sesion: 30 min de inactividad, cookie inaccesible desde JavaScript y solo por cookie (nunca en la URL) -->
+	<session-config>
+		<session-timeout>30</session-timeout>
+		<cookie-config>
+			<http-only>true</http-only>
+		</cookie-config>
+		<tracking-mode>COOKIE</tracking-mode>
+	</session-config>
+
+	<jsp-config>
+		<jsp-property-group>
+			<url-pattern>*.jsp</url-pattern>
+			<url-pattern>*.jspf</url-pattern>
+			<page-encoding>UTF-8</page-encoding>
+			<trim-directive-whitespaces>true</trim-directive-whitespaces>
+		</jsp-property-group>
+	</jsp-config>
+
+	<mime-mapping>
+		<extension>webp</extension>
+		<mime-type>image/webp</mime-type>
+	</mime-mapping>
+	<mime-mapping>
+		<extension>woff2</extension>
+		<mime-type>font/woff2</mime-type>
+	</mime-mapping>
+
+	<!-- Paginas de error (las vistas viven en WEB-INF y solo se alcanzan por aqui o por un servlet) -->
+	<error-page>
+		<error-code>403</error-code>
+		<location>/error</location>
+	</error-page>
+	<error-page>
+		<error-code>404</error-code>
+		<location>/error</location>
+	</error-page>
+	<error-page>
+		<error-code>405</error-code>
+		<location>/error</location>
+	</error-page>
+	<error-page>
+		<error-code>500</error-code>
+		<location>/error</location>
+	</error-page>
+	<error-page>
+		<exception-type>java.lang.Throwable</exception-type>
+		<location>/error</location>
+	</error-page>
+</web-app>

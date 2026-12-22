@@ -1,0 +1,1 @@
+Carpeta de recursos de Java (Eclipse la compila junto a src/main/java). Por ahora no se usa.
